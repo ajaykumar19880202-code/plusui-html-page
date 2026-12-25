@@ -1,0 +1,2256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PSTUTSTAMIL.COM — Adobe Photoshop CC 2019 Tutorials in Tamil &amp; English</title>
+  <meta name="description" content="Learn Adobe Photoshop CC 2019 in Tamil and English with interactive workspace tutorials, shortcuts, color grading, skin retouching, layer masking, PSD files, brushes, and fonts." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://www.pstutstamil.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="PSTUTSTAMIL.COM" />
+  <meta property="og:title" content="PSTUTSTAMIL.COM — Photoshop CC 2019 Tutorials in Tamil" />
+  <meta property="og:description" content="Interactive Photoshop CC 2019 tutorials, shortcuts, PSD files, brushes, and Tamil guides." />
+  <meta property="og:url" content="https://www.pstutstamil.com/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json" id="ldJsonSchema">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "PSTUTSTAMIL.COM",
+    "url": "https://www.pstutstamil.com/",
+    "description": "Adobe Photoshop CC 2019 tutorials in Tamil and English.",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://www.pstutstamil.com/search?q={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>
+  <style>
+    :root {
+      --bg-panel: #383838;
+      --bg-panel-header: #2b2b2b;
+      --bg-workspace: #1e1e1e;
+      --bg-card: #222222;
+      --bg-options: #454545;
+      --bg-input: #262626;
+      --border-dark: #1c1c1c;
+      --text-main: #e4e4e4;
+      --text-muted: #a6a6a6;
+      --accent-blue: #1473E6;
+      --ps-cyan: #31A8FF;
+      --menu-bg: #f4f4f4;
+      --menu-border: #9a9a9a;
+      --menu-text: #111111;
+      --menu-hover: #0078d7;
+      --sep: #d2d2d2;
+      --menu-h: 38px;
+      --options-h: 34px;
+      --toolbar-w: 104px;
+      --sidebar-w: 256px;
+      --status-h: 24px;
+      --post-font-size: 15px;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { height: 100%; background: var(--bg-workspace); color: var(--text-main); font-family: Segoe UI, Tahoma, Arial, sans-serif; overflow: hidden; }
+    button, input, textarea, select { font-family: inherit; }
+    button { background: none; border: none; cursor: pointer; color: inherit; }
+    input, textarea, select { outline: none; }
+    .svg-sprite-host { position: absolute; width: 0; height: 0; overflow: hidden; }
+    .ico-13 { width: 13px; height: 13px; }
+    .ico-14 { width: 14px; height: 14px; }
+    .ico-15 { width: 15px; height: 15px; }
+    .ico-16 { width: 16px; height: 16px; }
+    .ico-19 { width: 19px; height: 19px; }
+    .ico-21 { width: 21px; height: 21px; }
+    .ico-40 { width: 40px; height: 40px; }
+
+    .ps-splash { position: fixed; inset: 0; background: #141414; display: flex; align-items: center; justify-content: center; z-index: 99999; transition: opacity 0.35s ease, visibility 0.35s ease; }
+    .ps-splash.done { opacity: 0; visibility: hidden; pointer-events: none; }
+    .splash-card { text-align: center; width: 260px; }
+    .splash-ps-logo { width: 64px; height: 64px; margin: 0 auto 12px; border-radius: 12px; background: #001E36; border: 2px solid var(--ps-cyan); color: var(--ps-cyan); font-size: 32px; font-weight: 800; display: flex; align-items: center; justify-content: center; }
+    .splash-brand { font-size: 16px; font-weight: 800; color: #fff; letter-spacing: 0.6px; }
+    .splash-status { font-size: 12px; color: var(--text-muted); margin: 6px 0 12px; }
+    .splash-bar { height: 4px; background: #2c2c2c; border-radius: 999px; overflow: hidden; }
+    .splash-bar-fill { width: 100%; height: 100%; background: var(--ps-cyan); animation: loadBar 1.1s ease-out; }
+    @keyframes loadBar { from { transform: translateX(-100%); } to { transform: translateX(0); } }
+
+    .ps-app { display: flex; flex-direction: column; height: 100vh; }
+    .ps-app.reading-mode .ps-toolbar,
+    .ps-app.reading-mode .ps-sidebar,
+    .ps-app.reading-mode .ps-optionsbar,
+    .ps-app.reading-mode .ps-statusbar { display: none !important; }
+    .ps-app.reading-mode .ps-workspace { margin-left: 0 !important; }
+    .ps-app.light-theme {
+      --bg-panel: #e6e6e6;
+      --bg-panel-header: #d4d4d4;
+      --bg-workspace: #f2f2f2;
+      --bg-card: #ffffff;
+      --bg-options: #dcdcdc;
+      --bg-input: #ffffff;
+      --border-dark: #b8b8b8;
+      --text-main: #1b1b1b;
+      --text-muted: #555555;
+    }
+    .ps-app.light-theme .ps-menubar,
+    .ps-app.light-theme .ps-statusbar { background: #d4d4d4; color: #1b1b1b; }
+    .ps-app.light-theme .mob-toggle-btn { background: #2b2b2b; color: #ffffff !important; }
+    .ps-app.light-theme .mob-toggle-btn svg,
+    .ps-app.light-theme .mob-toggle-btn svg * { color: #ffffff !important; fill: #ffffff !important; }
+    .mob-toggle-btn svg, .mob-toggle-btn svg * { fill: #ffffff !important; }
+    #themeToggleBtn, #themeToggleBtn svg, #themeToggleBtn use, #themeToggleBtn * { color: #ffffff !important; fill: #ffffff !important; }
+    .ps-app.light-theme .ps-menu-trigger { color: #1b1b1b; }
+    .ps-app.light-theme .ps-search-box input { color: #1b1b1b; }
+    .ps-app.light-theme .opt-label,
+    .ps-app.light-theme .opt-check { color: #1b1b1b; background: #ececec; border-color: #b8b8b8; }
+    .ps-app.light-theme .opt-select,
+    .ps-app.light-theme .opt-action-btn,
+    .ps-app.light-theme .util-btn,
+    .ps-app.light-theme .top-reading-btn { background: #333; border-color: #555; color: #fff; }
+    .ps-app.light-theme .ps-doc-tab { background: #dcdcdc; color: #444; }
+    .ps-app.light-theme .ps-doc-tab.active { background: #ffffff; color: #111; }
+    .ps-app.light-theme .post-card,
+    .ps-app.light-theme .side-post-item,
+    .ps-app.light-theme .post-toc,
+    .ps-app.light-theme .post-engage,
+    .ps-app.light-theme .comment-item,
+    .ps-app.light-theme .pn-card { background: #f7f7f7; border-color: #d0d0d0; color: #1b1b1b; }
+    .ps-app.light-theme .post-header { background: linear-gradient(180deg, #f3f3f3 0%, #e7e7e7 100%); border-bottom-color: #d0d0d0; }
+    .ps-app.light-theme .post-header h1,
+    .ps-app.light-theme .post-body,
+    .ps-app.light-theme .post-body h2,
+    .ps-app.light-theme .post-card-title,
+    .ps-app.light-theme .side-info-title,
+    .ps-app.light-theme .ps-panel-header,
+    .ps-app.light-theme .ps-footer,
+    .ps-app.light-theme .footer-col h4 { color: #1b1b1b; }
+    .ps-app.light-theme .ps-footer { background: #e4e4e4; border-top-color: #c5c5c5; }
+    .ps-app.light-theme .ps-brand-text { color: #1b1b1b; }
+    .ps-app.light-theme .ps-brand-text span { color: #0066cc; }
+    .ps-app.light-theme .quiz-q { color: #111111; font-weight: 700; }
+    .ps-app.light-theme .quiz-opt { background: #ffffff; border-color: #9e9e9e; color: #111111; font-weight: 600; }
+    .ps-app.light-theme .quiz-opt:hover { background: #e9f2fc; border-color: #0066cc; color: #003d7a; }
+    .ps-app.light-theme .quiz-feedback { color: #0056b3; font-weight: 600; }
+    .ps-app.light-theme .daily-tip-box { background: #e8f1fb; border-color: #9ec2e6; border-left-color: #0066cc; color: #111111; }
+    .ps-app.light-theme .daily-tip-actions a,
+    .ps-app.light-theme .daily-tip-actions button { color: #0056b3 !important; font-weight: 700; }
+    .ps-app.light-theme .side-post-item { background: #ffffff; border-color: #c2c2c2; }
+    .ps-app.light-theme .side-info-meta,
+    .ps-app.light-theme .post-meta-row,
+    .ps-app.light-theme .post-card-meta,
+    .ps-app.light-theme .comment-date,
+    .ps-app.light-theme .pn-label { color: #444444; }
+    .ps-app.light-theme .post-card-cat,
+    .ps-app.light-theme .post-cat,
+    .ps-app.light-theme .comment-author { color: #0056b3; }
+    .ps-app.light-theme .ps-doc-tab { color: #222222; }
+    .ps-app.light-theme .ps-doc-tab.active { background: #ffffff; color: #000000; }
+    .ps-app.light-theme .ps-tabs-bar-wrap { background: #d8d8d8; }
+    .ps-app.light-theme .ps-toolbar { background: #e2e2e2; color: #1b1b1b; }
+    .ps-app.light-theme .ps-tool-btn { color: #1b1b1b; }
+    .ps-app.light-theme .ps-tool-btn:hover { background: #cccccc; color: #000000; }
+    .ps-app.light-theme .ps-tool-btn.active { background: #ffffff; color: #0056b3; border-color: #888888; }
+    .ps-app.light-theme .ps-panel-body { color: #1b1b1b; }
+    .ps-app.light-theme .ps-footer a { color: #2b2b2b; }
+    .ps-app.light-theme .ps-footer a:hover { color: #0056b3; }
+    .ps-app.light-theme .artboard-hero h1,
+    .ps-app.light-theme .artboard-hero p { color: #ffffff; }
+
+
+    .ps-menubar { height: var(--menu-h); background: #2b2b2b; border-bottom: 1px solid var(--border-dark); display: flex; align-items: center; justify-content: space-between; padding: 0 10px; gap: 8px; user-select: none; position: relative; z-index: 2000; flex-shrink: 0; }
+    .ps-menu-left { display: flex; align-items: center; gap: 4px; min-width: 0; flex: 1 1 auto; transition: all 0.25s ease; }
+    .mob-toggle-btn { display: none; width: 30px; height: 30px; align-items: center; justify-content: center; border-radius: 3px; color: #ffffff; flex-shrink: 0; }
+    .mob-toggle-btn svg { fill: currentColor; }
+    .mob-toggle-btn:hover { background: #3f3f3f; color: #fff; }
+    .ps-brand { display: inline-flex; align-items: center; gap: 6px; font-weight: 800; color: #fff; cursor: pointer; margin-right: 6px; white-space: nowrap; flex-shrink: 0; }
+    .ps-logo-box { background: #001E36; color: var(--ps-cyan); border: 1px solid var(--ps-cyan); padding: 2px 6px; border-radius: 3px; }
+    .ps-brand-text span { color: var(--ps-cyan); }
+    .menu-scroll-wrap { display: flex; align-items: center; min-width: 0; position: relative; }
+    .ps-menu-nav { list-style: none; display: flex; align-items: center; gap: 2px; overflow-x: auto; scrollbar-width: none; scroll-behavior: smooth; }
+    .ps-menu-nav::-webkit-scrollbar { display: none; }
+    .menu-scroll-btn { display: none; align-items: center; justify-content: center; width: 18px; height: 22px; margin-left: 2px; border-radius: 2px; background: #383838; border: 1px solid #555; color: var(--ps-cyan); font-size: 14px; font-weight: 800; line-height: 1; flex-shrink: 0; }
+    .menu-scroll-btn:hover { background: var(--menu-hover); color: #fff; }
+    .ps-menu-trigger { background: none; border: none; color: var(--text-main); padding: 6px 8px; font-size: 12.5px; cursor: pointer; border-radius: 2px; white-space: nowrap; }
+    .ps-menu-trigger:hover, .ps-menu-trigger.menu-active { background: var(--menu-hover); color: #fff; }
+
+    .ps-menu-popover { position: fixed; min-width: 255px; max-width: 360px; max-height: 84vh; overflow-y: auto; background: var(--menu-bg); color: var(--menu-text); border: 1px solid var(--menu-border); box-shadow: 3px 5px 14px rgba(0,0,0,.55); padding: 3px 0; font-size: 12px; line-height: 1.3; z-index: 9999; display: none; list-style: none; }
+    .ps-menu-popover.open { display: block; }
+
+    /* v6: Photoshop-style "Coming Next" popover card for Edit..Help */
+    .ps-coming-next-popover {
+      position: fixed;
+      width: 256px;
+      max-width: calc(100vw - 16px);
+      background: #282828;
+      color: #f0f0f0;
+      border: 1px solid #4d4d4d;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.72);
+      border-radius: 3px;
+      padding: 12px 14px;
+      z-index: 9999;
+      display: none;
+      pointer-events: none;
+    }
+    .ps-coming-next-popover.open { display: block; }
+    .ps-coming-next-popover.touch-open { pointer-events: auto; }
+    .cn-header {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 15px;
+      font-weight: 500;
+      color: #ffffff;
+      padding-bottom: 9px;
+      border-bottom: 1px solid #464646;
+      margin-bottom: 9px;
+      line-height: 1.25;
+    }
+    .cn-barrier {
+      width: 20px;
+      height: 16px;
+      border-radius: 2px;
+      border: 1px solid #111;
+      background: repeating-linear-gradient(-45deg, #f5c400, #f5c400 4px, #181818 4px, #181818 8px);
+      position: relative;
+      flex-shrink: 0;
+    }
+    .cn-barrier::before, .cn-barrier::after {
+      content: "";
+      position: absolute;
+      top: 1px;
+      width: 3px;
+      height: 3px;
+      border-radius: 50%;
+      background: #ff3b30;
+    }
+    .cn-barrier::before { left: 2px; }
+    .cn-barrier::after { right: 2px; }
+    .cn-desc { font-size: 12.5px; line-height: 1.45; color: #c8c8c8; }
+    .cn-menu-tag { display: inline-block; margin-top: 7px; font-size: 10.5px; color: var(--ps-cyan); font-family: var(--font-mono); }
+
+    .ps-dd-btn { width: 100%; background: none; border: none; display: flex; align-items: center; justify-content: space-between; gap: 18px; padding: 4px 12px 4px 24px; cursor: pointer; white-space: nowrap; position: relative; color: var(--menu-text); text-align: left; font-size: 12px; }
+    .ps-dd-btn:hover, .ps-dd-item.active-parent > .ps-dd-btn { background: var(--menu-hover); color: #fff; }
+    .dd-left { display: inline-flex; align-items: center; gap: 4px; }
+    .dd-check { position: absolute; left: 9px; font-size: 11px; font-weight: 700; }
+    .shortcut { font-size: 11px; opacity: .82; font-family: var(--font-mono); margin-left: auto; }
+    .ps-dd-sep { height: 1px; background: var(--sep); margin: 3px 8px; }
+
+    .ps-menu-right { display: flex; align-items: center; gap: 6px; flex: 0 0 auto; min-width: 0; transition: all 0.25s ease; }
+    .top-reading-btn { display: inline-flex; align-items: center; gap: 5px; padding: 5px 9px; border-radius: 3px; background: #333; border: 1px solid #555; color: #fff; font-size: 11px; font-weight: 600; white-space: nowrap; flex-shrink: 0; transition: all 0.2s ease; }
+    .top-reading-btn svg { fill: #ffffff; }
+    .top-reading-btn:hover { background: #4a4a4a; border-color: var(--ps-cyan); }
+    .top-reading-btn.active { background: var(--accent-blue); border-color: #0b57b7; }
+    .ps-search-wrap { position: relative; display: flex; align-items: center; min-width: 0; flex: 0 1 auto; }
+    .ps-search-box { display: flex; align-items: center; background: var(--bg-input); border: 1px solid var(--border-dark); border-radius: 4px; padding: 4px 9px; width: 210px; max-width: 100%; transition: width 0.26s ease, border-color 0.2s ease; }
+    .ps-search-box:focus-within { border-color: var(--ps-cyan); width: min(560px, calc(100vw - 300px)); }
+    .ps-menubar.search-expanded .ps-menu-nav { display: none; }
+    .ps-menubar.search-expanded .ps-menu-right { flex: 1 1 auto; justify-content: flex-end; }
+    .ps-menubar.search-expanded .ps-search-wrap { flex: 1 1 auto; }
+    .ps-menubar.search-expanded .ps-search-box { width: 100%; max-width: none; }
+    .ps-search-box svg { fill: var(--text-muted); margin-right: 6px; flex-shrink: 0; }
+    .ps-search-box input { width: 100%; background: none; border: none; color: #fff; font-size: 11.5px; }
+    .ps-search-results { display: none; position: absolute; top: calc(100% + 5px); right: 0; width: 420px; max-width: 92vw; max-height: 320px; overflow-y: auto; background: #303030; border: 1px solid #1a1a1a; box-shadow: 0 12px 28px rgba(0,0,0,0.7); border-radius: 3px; z-index: 5000; }
+    .ps-search-results.open { display: block; }
+    .search-res-item { display: flex; align-items: center; justify-content: space-between; padding: 8px 11px; border-bottom: 1px solid #3d3d3d; cursor: pointer; }
+    .search-res-item:hover { background: var(--menu-hover); color: #fff; }
+    .search-res-title { font-weight: 600; font-size: 11.5px; }
+    .search-res-meta { font-size: 10px; color: var(--text-muted); }
+    .search-res-item:hover .search-res-meta { color: #fff; }
+    .search-badge { font-family: var(--font-mono); font-size: 10px; background: #222; border: 1px solid #4c4c4c; padding: 2px 6px; border-radius: 2px; margin-left: 8px; }
+
+    .ps-optionsbar { height: var(--options-h); background: var(--bg-options); border-bottom: 1px solid var(--border-dark); display: flex; align-items: center; justify-content: space-between; padding: 0 10px; gap: 10px; flex-shrink: 0; overflow-x: auto; scrollbar-width: none; }
+    .ps-optionsbar::-webkit-scrollbar { display: none; }
+    .opt-group { display: flex; align-items: center; gap: 6px; white-space: nowrap; }
+    .opt-tool-icon { display: inline-flex; align-items: center; justify-content: center; width: 26px; height: 24px; border-radius: 2px; background: #2f2f2f; border: 1px solid #222; color: var(--ps-cyan); flex-shrink: 0; }
+    .opt-tool-icon svg { fill: currentColor; }
+    .opt-sep { width: 1px; height: 18px; background: #6b6b6b; margin: 0 2px; }
+    .opt-label { font-size: 10.5px; color: #dcdcdc; }
+    .opt-select { background: #383838; border: 1px solid #242424; border-radius: 2px; padding: 2px 5px; font-size: 10.8px; color: #f5f5f5; cursor: pointer; }
+    .opt-select:hover, .opt-select:focus { border-color: var(--ps-cyan); }
+    .opt-check { display: inline-flex; align-items: center; gap: 4px; font-size: 10.8px; color: #eee; cursor: pointer; padding: 2px 5px; border-radius: 2px; background: #383838; border: 1px solid #242424; }
+    .opt-check:hover { background: #484848; color: #fff; }
+    .opt-check input { accent-color: var(--ps-cyan); cursor: pointer; }
+    .opt-action-btn { background: #3a3a3a; border: 1px solid #252525; border-radius: 2px; padding: 3px 7px; font-size: 10.5px; color: #fff; cursor: pointer; }
+    .opt-action-btn:hover { background: #4e4e4e; }
+
+    .ps-main { flex: 1; display: flex; min-height: 0; overflow: hidden; position: relative; }
+    .ps-toolbar { width: var(--toolbar-w); background: var(--bg-panel); border-right: 1px solid var(--border-dark); display: flex; flex-direction: column; align-items: center; padding: 4px 6px 12px; flex-shrink: 0; overflow-y: auto; overflow-x: hidden; scrollbar-width: thin; scrollbar-color: #555 transparent; z-index: 120; }
+    .ps-toolbar::-webkit-scrollbar { width: 4px; height: 0; }
+    .ps-toolbar::-webkit-scrollbar-thumb { background: #5a5a5a; border-radius: 4px; }
+    .ps-toolbar::-webkit-scrollbar-track { background: transparent; }
+    .ps-toolbar.single-col { width: 68px; }
+    .toolbar-col-toggle { width: 100%; display: flex; justify-content: flex-start; padding: 2px 3px 5px; border-bottom: 1px solid #474747; margin-bottom: 5px; }
+    .col-toggle-btn { font-size: 11px; font-weight: 800; color: #d0d0d0; padding: 2px 5px; border-radius: 3px; background: #2f2f2f; border: 1px solid #222; }
+    .col-toggle-btn:hover { background: var(--accent-blue); color: #fff; }
+    .toolbar-grip { width: 34px; height: 5px; border-top: 2px dotted #686868; margin-bottom: 5px; }
+    .tools-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 5px; width: 100%; }
+    .ps-toolbar.single-col .tools-grid { grid-template-columns: 1fr; }
+    .ps-toolbar.single-col .ps-tool-btn { width: 42px; height: 34px; margin: 0 auto; }
+    .tool-slot { display: flex; justify-content: center; }
+    .ps-tool-btn { width: 40px; height: 36px; border-radius: 4px; display: flex; align-items: center; justify-content: center; color: var(--text-main); position: relative; }
+    .ps-tool-btn:hover { background: #4e4e4e; color: #fff; }
+    .ps-tool-btn.active { background: #232323; border: 1px solid #1a1a1a; box-shadow: inset 0 1px 3px rgba(0,0,0,0.7); color: var(--ps-cyan); }
+    .ps-tool-btn.has-sub::after { content: ""; position: absolute; right: 2px; bottom: 2px; border-left: 3.5px solid transparent; border-bottom: 3.5px solid #a0a0a0; }
+    .ps-tool-btn svg { fill: currentColor; }
+
+    .toolbar-colors { margin-top: 10px; padding-top: 8px; border-top: 1px solid #4a4a4a; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%; }
+    .swatch-controls { display: flex; align-items: center; justify-content: space-between; width: 38px; font-size: 9.5px; color: var(--text-muted); }
+    .swatch-mini-btn { font-size: 10px; color: #d0d0d0; padding: 1px 2px; border-radius: 2px; }
+    .swatch-box-wrap { position: relative; width: 46px; height: 42px; }
+    .sw-bg { position: absolute; right: 2px; bottom: 2px; width: 26px; height: 26px; background: #fff; border: 1px solid #111; cursor: pointer; }
+    .sw-fg { position: absolute; left: 2px; top: 2px; width: 26px; height: 26px; background: #000; border: 1px solid #111; z-index: 2; cursor: pointer; }
+    .toolbar-modes { margin-top: 8px; padding-top: 8px; border-top: 1px solid #4a4a4a; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%; }
+    .ps-toolbar:not(.single-col) .toolbar-modes { flex-direction: row; justify-content: center; gap: 6px; }
+    .mode-btn { width: 32px; height: 28px; border-radius: 3px; display: flex; align-items: center; justify-content: center; color: var(--text-main); position: relative; }
+    .mode-btn.has-sub::after { content: ""; position: absolute; right: 2px; bottom: 2px; border-left: 3.5px solid transparent; border-bottom: 3.5px solid #a0a0a0; }
+    .mode-btn:hover { background: #4e4e4e; color: #fff; }
+    .mode-btn.active { background: #232323; border: 1px solid #1a1a1a; color: var(--ps-cyan); }
+    .mode-btn svg { fill: currentColor; }
+    .ps-app.quick-mask-on .ps-workspace { box-shadow: inset 0 0 0 3px rgba(255, 65, 65, 0.75); }
+    .ps-app.screen-mode-full .ps-sidebar, .ps-app.screen-mode-full .ps-optionsbar { display: none !important; }
+
+    .subtool-flyout { display: none; position: fixed; min-width: 205px; background: #353535; border: 1px solid #1c1c1c; border-radius: 3px; box-shadow: 0 10px 26px rgba(0,0,0,0.7); padding: 4px 0; z-index: 6500; }
+    .subtool-flyout.open { display: block; }
+    .subtool-item { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 6px 11px; font-size: 11.5px; color: var(--text-main); text-align: left; }
+    .subtool-item:hover { background: #5a5a5a; color: #fff; }
+    .subtool-left { display: inline-flex; align-items: center; gap: 8px; min-width: 0; }
+    .subtool-ico { width: 16px; height: 16px; display: inline-flex; align-items: center; justify-content: center; color: var(--ps-cyan); flex-shrink: 0; }
+    .subtool-ico svg { fill: currentColor; }
+    .sub-key { color: var(--text-muted); font-family: var(--font-mono); font-size: 10.5px; }
+
+
+    /* v31: Coming Next per-tool state (icon-only blur, name & tooltip crisp) */
+    .coming-next-icon-blur svg,
+    .swatch-box-wrap.coming-next-icon-blur {
+      filter: blur(3.2px) saturate(0.55);
+      opacity: 0.62;
+      transition: filter 0.2s ease, opacity 0.2s ease;
+    }
+    .ps-tool-btn.coming-next-tool::before,
+    .mode-btn.coming-next-tool::before {
+      display: none;
+      content: none;
+    }
+    .toolbar-colors.coming-next-tool {
+      position: relative;
+    }
+    .toolbar-colors.coming-next-tool::after {
+      content: "Coming Soon";
+      font-size: 8.5px;
+      font-weight: 700;
+      color: #f5c400;
+      letter-spacing: 0.2px;
+      margin-top: 2px;
+    }
+    .ps-tooltip.coming-next-tt {
+      background: #232323;
+      border: 1px solid #f5c400;
+      color: #f3f3f3;
+      filter: none !important;
+    }
+    .ps-tooltip.coming-next-tt .tt-title { color: #ffffff; filter: none !important; }
+    .ps-tooltip.coming-next-tt .tt-desc { color: #d6d6d6; filter: none !important; }
+    .ps-tooltip.coming-next-tt .tt-key {
+      background: #f5c400;
+      border-color: #c79f00;
+      color: #141414;
+    }
+    .cn-tool-banner {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 5px 10px;
+      border-radius: 3px;
+      background: rgba(245, 196, 0, 0.14);
+      border: 1px solid #f5c400;
+      color: #ffe066;
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .ps-tooltip { display: none; position: fixed; z-index: 9000; background: #FFF9C4; border: 1px solid #E6B800; border-radius: 5px; padding: 8px 11px; max-width: 255px; box-shadow: 0 6px 18px rgba(0,0,0,0.45); pointer-events: none; }
+    .ps-tooltip.show { display: block; }
+    .tt-head { display: flex; align-items: center; gap: 7px; margin-bottom: 4px; }
+    .tt-title { font-weight: 800; font-size: 12.5px; color: #111827; }
+    .tt-key { background: #FFD84D; border: 1px solid #D99B00; color: #111827; font-weight: 800; font-size: 10.5px; padding: 1px 6px; border-radius: 4px; }
+    .tt-desc { font-size: 11.5px; line-height: 1.45; color: #1f2937; }
+
+    /* #3: 1-letter / ~10px space between toolbar and content box so it doesn't look like raw workspace */
+    .ps-workspace { flex: 1; display: flex; flex-direction: column; background: var(--bg-workspace); min-width: 0; overflow: hidden; margin-left: 10px; border-left: 1px solid #141414; }
+    .ps-tabs-bar-wrap { position: relative; height: 29px; background: #2f2f2f; border-bottom: 1px solid var(--border-dark); display: flex; align-items: flex-end; flex-shrink: 0; }
+    .ps-tabs-bar { flex: 1; height: 29px; display: flex; align-items: flex-end; overflow-x: auto; scrollbar-width: none; min-width: 0; }
+    .ps-tabs-bar::-webkit-scrollbar { display: none; }
+    .ps-doc-tab { height: 28px; padding: 0 11px; display: inline-flex; align-items: center; gap: 7px; background: #333; border-right: 1px solid var(--border-dark); border-top: 2px solid transparent; color: var(--text-muted); font-size: 11px; white-space: nowrap; cursor: pointer; flex-shrink: 0; }
+    .ps-doc-tab.active { background: var(--bg-workspace); border-top-color: var(--accent-blue); color: #fff; font-weight: 600; }
+    .tab-close { font-size: 13px; opacity: 0.65; padding: 0 2px; }
+    .tab-close:hover { opacity: 1; color: #ff6b6b; }
+    .tabs-overflow-btn { height: 28px; padding: 0 9px; background: #2a2a2a; border-left: 1px solid var(--border-dark); color: var(--ps-cyan); font-size: 11px; font-weight: 800; letter-spacing: -1px; display: none; align-items: center; justify-content: center; flex-shrink: 0; }
+    .tabs-overflow-btn.visible { display: inline-flex; }
+    .tabs-overflow-btn:hover { background: var(--menu-hover); color: #fff; }
+    .tabs-overflow-menu { display: none; position: fixed; min-width: 220px; max-width: 300px; max-height: 300px; overflow-y: auto; background: #2b2b2b; border: 1px solid #555; border-radius: 3px; box-shadow: 0 10px 24px rgba(0,0,0,0.7); z-index: 6600; padding: 4px 0; }
+    .tabs-overflow-menu.open { display: block; }
+    .tabs-overflow-item { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 7px 11px; font-size: 11.5px; color: #e4e4e4; text-align: left; }
+    .tabs-overflow-item:hover { background: var(--menu-hover); color: #fff; }
+    .tabs-overflow-item.active { color: var(--ps-cyan); font-weight: 700; }
+
+    .ps-canvas-scroll { flex: 1; overflow-y: auto; scroll-behavior: smooth; }
+    .ps-artboard { background: var(--bg-card); border-bottom: 1px solid #141414; overflow: visible; }
+    .artboard-hero { padding: 22px 24px; background: linear-gradient(135deg, #001E36 0%, #1c2a35 55%, #252525 100%); border-bottom: 1px solid #303030; }
+    .hero-eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 0.8px; text-transform: uppercase; color: var(--ps-cyan); margin-bottom: 6px; }
+    .artboard-hero h1 { font-size: 23px; color: #fff; line-height: 1.25; margin-bottom: 8px; }
+    .artboard-hero p { font-size: 13.5px; color: #d0d8df; line-height: 1.55; max-width: 680px; }
+
+
+    /* v16: Download Resources & Levels filter bar */
+    .home-filter-bar { position: sticky; top: 0; z-index: 85; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 20px; background: rgba(38, 38, 38, 0.96); backdrop-filter: blur(6px); border-bottom: 1px solid #3d3d3d; box-shadow: 0 3px 10px rgba(0,0,0,0.35); }
+    .hf-group { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .hf-label { font-size: 11px; font-weight: 700; color: #cfcfcf; text-transform: uppercase; letter-spacing: 0.4px; }
+    .hf-select { background: #1e1e1e; border: 1px solid #4a4a4a; color: #f0f0f0; padding: 5px 10px; border-radius: 3px; font-size: 12px; cursor: pointer; min-width: 155px; }
+    .hf-select:hover, .hf-select:focus { border-color: var(--ps-cyan); }
+    .hf-reset-btn { background: #383838; border: 1px solid #555; color: #eee; padding: 5px 10px; border-radius: 3px; font-size: 11.5px; cursor: pointer; }
+    .hf-reset-btn:hover { background: var(--accent-blue); border-color: #0b57b7; color: #fff; }
+    .hf-count { font-size: 11px; color: var(--ps-cyan); font-weight: 600; margin-left: auto; }
+    .post-card-badges { display: flex; gap: 5px; flex-wrap: wrap; margin-bottom: 5px; }
+    .hf-badge { font-size: 9.5px; font-weight: 700; padding: 2px 6px; border-radius: 2px; text-transform: uppercase; }
+    .hf-badge.res { background: #0b3c5d; color: #7ed6ff; border: 1px solid #1b6ca8; }
+    .hf-badge.lvl-beginner { background: #1b4332; color: #95d5b2; border: 1px solid #2d6a4f; }
+    .hf-badge.lvl-intermediate { background: #5a3e00; color: #ffd166; border: 1px solid #996c00; }
+    .hf-badge.lvl-expert { background: #590d22; color: #ff8fa3; border: 1px solid #a4133c; }
+    .hf-empty { grid-column: 1 / -1; text-align: center; padding: 28px 16px; color: var(--text-muted); font-size: 13px; background: #262626; border: 1px dashed #444; border-radius: 4px; }
+    .ps-app.light-theme .home-filter-bar { background: rgba(232, 232, 232, 0.96); border-bottom-color: #c8c8c8; box-shadow: 0 2px 8px rgba(0,0,0,0.12); }
+    .ps-app.light-theme .hf-label { color: #222222; }
+    .ps-app.light-theme .hf-select { background: #ffffff; border-color: #9e9e9e; color: #111111; }
+    .ps-app.light-theme .hf-reset-btn { background: #ffffff; border-color: #9e9e9e; color: #111111; }
+    .ps-app.light-theme .hf-reset-btn:hover { background: #0066cc; color: #ffffff; border-color: #0056b3; }
+    .ps-app.light-theme .hf-count { color: #0056b3; }
+    .ps-app.light-theme .hf-empty { background: #f5f5f5; border-color: #bbbbbb; color: #333333; }
+
+    .post-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; padding: 20px; }
+    .post-card { background: #272727; border: 1px solid #383838; border-radius: 3px; overflow: hidden; cursor: pointer; display: flex; flex-direction: column; }
+    .post-card:hover { border-color: var(--accent-blue); }
+    .post-card-thumb { position: relative; height: 112px; display: flex; align-items: center; justify-content: center; color: #fff; font-weight: 700; font-size: 13px; overflow: visible; }
+    .vid-badge-ext { position: absolute; bottom: 8px; right: 8px; background: #e11d2a; color: #ffffff; border: 2px solid #ffffff; border-radius: 3px; padding: 1px 6px; font-size: 9.5px; font-weight: 900; letter-spacing: 0.5px; text-transform: uppercase; box-shadow: 0 2px 6px rgba(0,0,0,0.55); z-index: 5; pointer-events: none; }
+    .post-card-body { padding: 12px; flex: 1; display: flex; flex-direction: column; }
+    .post-card-cat { font-size: 10px; color: var(--ps-cyan); text-transform: uppercase; font-weight: 700; margin-bottom: 4px; }
+    .post-card-title { font-size: 14px; color: #fff; font-weight: 600; line-height: 1.35; margin-bottom: 6px; }
+    .post-card-meta { font-size: 11px; color: var(--text-muted); margin-top: auto; }
+
+    .post-header { padding: 20px 24px 14px; background: linear-gradient(180deg, #272727 0%, #1f1f1f 100%); border-bottom: 1px solid #303030; }
+    .post-cat { color: var(--ps-cyan); font-size: 11px; font-weight: 700; text-transform: uppercase; margin-bottom: 6px; }
+    .post-header h1 { font-size: 21px; color: #fff; line-height: 1.3; margin-bottom: 8px; }
+    .post-meta-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; font-size: 11.5px; color: var(--text-muted); margin-bottom: 12px; }
+
+    /* v17: Compact Sticky Post Bar (Post title + Bookmark + A-/A+) */
+    .post-sticky-bar {
+      position: sticky;
+      top: 0;
+      z-index: 90;
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 6px 14px;
+      background: rgba(31, 31, 31, 0.96);
+      backdrop-filter: blur(6px);
+      border-bottom: 1px solid #3c3c3c;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.4);
+    }
+    .post-sticky-bar.visible { display: flex; }
+    .psb-title {
+      font-size: 12px;
+      font-weight: 600;
+      color: #f0f0f0;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      min-width: 0;
+      flex: 1;
+    }
+    .psb-actions { display: flex; align-items: center; gap: 5px; flex-shrink: 0; }
+    .psb-actions .util-btn { padding: 3px 7px; font-size: 10.5px; }
+    .ps-app.light-theme .post-sticky-bar {
+      background: rgba(235, 235, 235, 0.96);
+      border-bottom-color: #c5c5c5;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+    }
+    .ps-app.light-theme .psb-title { color: #1b1b1b; }
+
+    .post-utility-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 12px; background: #2b2b2b; border: 1px solid #3c3c3c; border-radius: 3px; }
+    .util-group { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+    .util-btn { display: inline-flex; align-items: center; gap: 5px; padding: 5px 10px; background: #3a3a3a; border: 1px solid #4f4f4f; border-radius: 2px; font-size: 11px; color: var(--text-main); }
+    .util-btn:hover { background: #484848; color: #fff; }
+    .util-btn.active { background: var(--accent-blue); border-color: #0b57b7; color: #fff; }
+
+    .post-body { padding: 20px 24px; font-size: var(--post-font-size); line-height: 1.7; color: #dadada; }
+    .post-body h2 { font-size: 1.25em; color: #fff; margin: 20px 0 8px; padding-bottom: 4px; border-bottom: 1px solid #333; }
+    .post-body p { margin-bottom: 12px; }
+    .post-body kbd, .post-body code { display: inline-block; padding: 1px 6px; font-family: var(--font-mono); font-size: 0.82em; background: #333; border: 1px solid #555; border-radius: 3px; color: #fff; }
+
+    /* #5: YouTube video embed */
+    .yt-embed-wrap { position: relative; width: 100%; padding-top: 56.25%; border-radius: 4px; overflow: hidden; border: 1px solid #3a3a3a; background: #111; margin: 14px 0 18px; }
+
+    /* v18 SEO: Click-to-load YouTube facade (zero upfront iframe blocking) */
+    .yt-facade { position: relative; width: 100%; padding-top: 56.25%; border-radius: 4px; overflow: hidden; border: 1px solid #3a3a3a; background: #111 center/cover no-repeat; margin: 14px 0 18px; cursor: pointer; }
+    .yt-facade-overlay { position: absolute; inset: 0; background: rgba(0,0,0,0.32); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; transition: background 0.2s ease; }
+    .yt-facade:hover .yt-facade-overlay { background: rgba(0,0,0,0.18); }
+    .yt-play-btn { width: 64px; height: 44px; border-radius: 10px; background: #e11d2a; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 20px; box-shadow: 0 4px 16px rgba(0,0,0,0.55); }
+    .yt-facade-label { color: #fff; font-size: 11.5px; font-weight: 700; background: rgba(0,0,0,0.68); padding: 3px 10px; border-radius: 999px; }
+
+    .yt-embed-wrap iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+
+    .ba-container { position: relative; width: 100%; height: 220px; border-radius: 3px; overflow: hidden; border: 1px solid #3a3a3a; margin: 16px 0; user-select: none; touch-action: none; }
+    .ba-layer { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 20px; color: #fff; }
+    .ba-before { background: linear-gradient(135deg, #4b5563, #374151); filter: grayscale(85%); }
+    .ba-after { background: linear-gradient(135deg, #0b2c3d, #1473E6, #f97316); clip-path: inset(0 50% 0 0); }
+    .ba-label { position: absolute; top: 10px; padding: 3px 8px; background: rgba(0,0,0,0.65); color: #fff; font-size: 10.5px; font-weight: 700; border-radius: 2px; z-index: 4; }
+    .ba-label.left { left: 10px; }
+    .ba-label.right { right: 10px; }
+    .ba-handle { position: absolute; top: 0; bottom: 0; left: 50%; width: 3px; background: #fff; cursor: ew-resize; z-index: 5; transform: translateX(-50%); }
+    .ba-handle::after { content: "⇆"; position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%); width: 30px; height: 30px; border-radius: 50%; background: var(--accent-blue); color: #fff; border: 2px solid #fff; display: flex; align-items: center; justify-content: center; }
+
+    .post-toc { background: #272727; border: 1px solid #3b3b3b; border-left: 3px solid var(--accent-blue); border-radius: 3px; padding: 12px 16px; margin-bottom: 18px; }
+    .post-toc-title { font-size: 12px; font-weight: 700; color: #fff; text-transform: uppercase; margin-bottom: 8px; }
+    .post-toc ul { list-style: none; display: flex; flex-direction: column; gap: 5px; }
+    .post-toc a { font-size: 13px; color: #9ad1ff; cursor: pointer; }
+
+    .post-engage { margin: 22px 0 18px; padding: 14px 16px; background: #262626; border: 1px solid #3a3a3a; border-radius: 4px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; }
+    .vote-3d-btn { display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px; border-radius: 999px; font-size: 12px; font-weight: 700; color: #f5f5f5; }
+    .vote-3d-btn.like { background: linear-gradient(180deg, #2b8dff, #0b56b3); box-shadow: 0 4px 0 #073875; }
+    .vote-3d-btn.dislike { background: linear-gradient(180deg, #ff5d5d, #a81c1c); box-shadow: 0 4px 0 #6e0f0f; }
+    .vote-count { background: rgba(0,0,0,0.28); padding: 2px 8px; border-radius: 999px; font-size: 11px; }
+    .star-btn { font-size: 20px; color: #555; }
+    .star-btn.lit { color: #f5b942; }
+
+    .post-prev-next { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 20px; }
+    .pn-card { background: #282828; border: 1px solid #3b3b3b; padding: 10px 14px; border-radius: 3px; cursor: pointer; transition: transform 0.16s ease, background 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease; }
+    .pn-card:hover { background: #343c46; border-color: var(--ps-cyan); transform: translateY(-2px); box-shadow: 0 6px 14px rgba(0,0,0,0.4); }
+    .pn-label { font-size: 10px; text-transform: uppercase; color: var(--text-muted); }
+    .pn-title { font-size: 12.5px; color: #fff; font-weight: 600; }
+
+    .comments-box { margin-top: 24px; padding-top: 18px; border-top: 1px solid #343434; }
+    .comment-form { display: flex; flex-direction: column; gap: 8px; margin-bottom: 14px; }
+    .comment-input { width: 100%; background: #2b2b2b; border: 1px solid #444; border-radius: 3px; padding: 8px 10px; font-size: 12.5px; color: #fff; }
+    .comment-item { background: #262626; border: 1px solid #363636; padding: 10px 12px; border-radius: 3px; margin-bottom: 8px; }
+    .comment-author { font-size: 12px; font-weight: 700; color: var(--ps-cyan); }
+    .comment-date { font-size: 10.5px; color: var(--text-muted); margin-left: 8px; }
+    .comment-text { font-size: 13px; color: #ddd; margin-top: 4px; }
+
+    .ps-footer { background: #222; border-top: 1px solid #333; padding: 20px 24px 16px; color: var(--text-muted); font-size: 11.5px; }
+    .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 18px; margin-bottom: 18px; }
+    .footer-col h4 { color: #fff; font-size: 12px; margin-bottom: 8px; }
+    .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 5px; }
+    .footer-col a { color: var(--text-muted); cursor: pointer; text-decoration: none; }
+    .social-3d-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+    .social-3d { width: 38px; height: 38px; border-radius: 10px; display: inline-flex; align-items: center; justify-content: center; color: #fff; text-decoration: none; }
+    .social-3d svg { fill: #fff; }
+    .s-ig { background: #c100b8; box-shadow: 0 4px 0 #6e0078; }
+    .s-fb { background: #1877f2; box-shadow: 0 4px 0 #042e7a; }
+    .s-yt { background: #e01010; box-shadow: 0 4px 0 #700000; }
+    .s-tg { background: #1dc8ff; box-shadow: 0 4px 0 #004e7a; }
+    .footer-bottom { border-top: 1px solid #333; padding-top: 12px; display: flex; justify-content: space-between; font-size: 11px; flex-wrap: wrap; gap: 8px; }
+
+    .ps-sidebar { width: var(--sidebar-w); background: var(--bg-panel); border-left: 1px solid var(--border-dark); display: flex; flex-direction: column; flex-shrink: 0; overflow-y: auto; z-index: 120; }
+    .ps-panel { border-bottom: 1px solid var(--border-dark); }
+    .ps-panel-header { height: 27px; background: var(--bg-panel-header); border-bottom: 1px solid var(--border-dark); display: flex; align-items: center; justify-content: space-between; padding: 0 10px; font-size: 11px; font-weight: 600; color: #fff; }
+    .ps-panel-body { padding: 8px; }
+    .side-post-item { display: flex; gap: 9px; padding: 7px; background: #424242; border: 1px solid #303030; border-radius: 2px; margin-bottom: 6px; cursor: pointer; }
+    .side-post-item:last-child { margin-bottom: 0; }
+    .side-thumb { width: 44px; height: 36px; border-radius: 2px; flex-shrink: 0; display: flex; align-items: center; justify-content: center; font-size: 10px; font-weight: 700; color: #fff; }
+    .side-info-title { font-size: 11px; font-weight: 600; color: #f0f0f0; line-height: 1.3; margin-bottom: 2px; }
+    .side-info-meta { font-size: 10px; color: var(--text-muted); }
+
+    /* #7: Daily Tips & Quiz in Right Sidebar */
+    .daily-tip-box { background: #2c353d; border: 1px solid #3f5263; border-left: 3px solid var(--ps-cyan); border-radius: 2px; padding: 8px 9px; font-size: 11px; line-height: 1.45; color: #e6f2ff; }
+    .daily-tip-actions { display: flex; justify-content: space-between; align-items: center; margin-top: 7px; font-size: 10px; color: var(--text-muted); }
+    .quiz-q { font-size: 11px; font-weight: 600; color: #fff; margin-bottom: 7px; line-height: 1.4; }
+    .quiz-opt { width: 100%; text-align: left; padding: 5px 8px; margin-bottom: 4px; background: #424242; border: 1px solid #2e2e2e; border-radius: 2px; font-size: 11px; color: #e8e8e8; }
+    .quiz-opt:hover { background: #525252; }
+    .quiz-opt.correct { background: #1b5e20; border-color: #4caf50; color: #fff; }
+    .quiz-opt.wrong { background: #7f1d1d; border-color: #ef4444; color: #fff; }
+    .quiz-feedback { font-size: 10.5px; color: var(--ps-cyan); margin-top: 4px; min-height: 14px; }
+
+    .ps-statusbar { height: var(--status-h); background: var(--bg-panel-header); border-top: 1px solid var(--border-dark); display: flex; align-items: center; justify-content: space-between; padding: 0 10px; font-size: 11px; color: var(--text-muted); flex-shrink: 0; }
+
+    .fab-stack { position: fixed; right: 16px; bottom: 34px; display: flex; flex-direction: column; align-items: center; gap: 10px; z-index: 4000; }
+    .fab-btn { width: 42px; height: 42px; border-radius: 50%; background: #2b2b2b; border: 1px solid #555; color: #fff; display: flex; align-items: center; justify-content: center; position: relative; }
+    .fab-btn svg { fill: currentColor; }
+    .bell-dot { position: absolute; top: 4px; right: 5px; width: 9px; height: 9px; border-radius: 50%; background: #ff3b30; }
+    .btt-btn { width: 44px; height: 44px; border-radius: 50%; background: #242424; color: #fff; display: flex; align-items: center; justify-content: center; position: relative; font-weight: 700; }
+    .btt-ring { position: absolute; inset: 0; width: 44px; height: 44px; transform: rotate(-90deg); }
+    .btt-ring circle { fill: none; stroke-width: 3; }
+    .btt-ring .ring-bg { stroke: #444; }
+    .btt-ring .ring-prog { stroke: var(--ps-cyan); stroke-dasharray: 125.66; stroke-dashoffset: 125.66; }
+
+    .ai-drawer { display: none; position: fixed; right: 68px; bottom: 34px; width: 320px; max-width: calc(100vw - 84px); height: 370px; background: #2c2c2c; border: 1px solid #4e4e4e; border-radius: 6px; flex-direction: column; z-index: 4500; overflow: hidden; }
+    .ai-drawer.open { display: flex; }
+    .ai-header { padding: 8px 12px; background: #1f1f1f; border-bottom: 1px solid #3f3f3f; display: flex; align-items: center; justify-content: space-between; }
+    .ai-title { font-weight: 700; color: #fff; font-size: 12px; display: flex; align-items: center; gap: 6px; }
+    .lang-toggle { display: inline-flex; background: #333; border-radius: 3px; overflow: hidden; border: 1px solid #4d4d4d; }
+    .lang-btn { padding: 2px 7px; font-size: 10px; color: var(--text-muted); }
+    .lang-btn.active { background: var(--accent-blue); color: #fff; }
+    .ai-messages { flex: 1; overflow-y: auto; padding: 10px; display: flex; flex-direction: column; gap: 8px; }
+    .ai-msg { padding: 7px 10px; border-radius: 4px; font-size: 12px; max-width: 88%; }
+    .ai-msg.bot { background: #3b3b3b; color: #f0f0f0; align-self: flex-start; }
+    .ai-msg.user { background: var(--accent-blue); color: #fff; align-self: flex-end; }
+    .ai-input-bar { display: flex; gap: 5px; padding: 8px; background: #232323; border-top: 1px solid #3f3f3f; }
+    .ai-input { flex: 1; background: #333; border: 1px solid #4a4a4a; border-radius: 3px; padding: 6px 8px; font-size: 11.5px; color: #fff; }
+    .ai-icon-btn { width: 30px; height: 30px; border-radius: 3px; background: #3a3a3a; color: #fff; display: flex; align-items: center; justify-content: center; }
+
+    .mob-backdrop { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.55); z-index: 110; }
+    .mob-backdrop.open { display: block; }
+    .ps-modal-backdrop { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.65); align-items: center; justify-content: center; z-index: 7000; padding: 16px; }
+    .ps-modal-backdrop.open { display: flex; }
+    .ps-modal { width: 100%; max-width: 360px; background: #323232; border: 1px solid #555; border-radius: 4px; padding: 18px 20px; }
+    .ps-modal h3 { font-size: 15px; color: #fff; margin-bottom: 6px; }
+    .ps-modal p { font-size: 12px; color: #ccc; margin-bottom: 12px; }
+    .btn-primary { display: inline-block; background: var(--accent-blue); color: #fff; padding: 7px 14px; border-radius: 3px; font-weight: 600; font-size: 12px; text-decoration: none; }
+    .ps-toast { position: fixed; bottom: 34px; left: 50%; transform: translateX(-50%) translateY(18px); background: var(--accent-blue); color: #fff; padding: 7px 14px; border-radius: 3px; font-size: 12px; opacity: 0; pointer-events: none; transition: 0.2s; z-index: 8000; }
+    .ps-toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    
+    /* Mobile 6-Button Bottom Menu (uses existing workspace actions) */
+    .mob-bottom-nav { display: none; }
+    .mob-subsheet { display: none; }
+    @media (max-width: 980px) {
+      .ps-app { padding-bottom: 58px; }
+      .fab-stack { bottom: 112px; right: 12px; gap: 9px; }
+      .ai-drawer { bottom: 164px; }
+      .ps-toast { bottom: 74px; }
+      .ps-toolbar, .ps-sidebar { bottom: 58px; }
+      .mob-bottom-nav {
+        display: grid;
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+        position: fixed;
+        left: 0; right: 0; bottom: 0;
+        height: 58px;
+        background: #232323;
+        border-top: 1px solid #121212;
+        box-shadow: 0 -4px 16px rgba(0,0,0,0.55);
+        z-index: 4200;
+        user-select: none;
+      }
+      .ps-app.light-theme .mob-bottom-nav {
+        background: #e2e2e2;
+        border-top-color: #b5b5b5;
+        box-shadow: 0 -3px 12px rgba(0,0,0,0.14);
+      }
+      .mob-nav-btn {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 2px;
+        padding: 4px 2px;
+        font-size: 9.5px;
+        font-weight: 600;
+        color: #d8d8d8;
+        min-width: 0;
+        position: relative;
+      }
+      .mob-nav-btn svg { width: 24px; height: 24px; flex-shrink: 0; filter: drop-shadow(0 2px 3px rgba(0,0,0,0.45)); transition: transform 0.16s ease; } .mob-nav-btn.open svg, .mob-nav-btn:active svg { transform: translateY(-2px) scale(1.1); }
+      .mob-nav-btn.active, .mob-nav-btn.open { color: var(--ps-cyan); background: rgba(49,168,255,0.12); }
+      .ps-app.light-theme .mob-nav-btn { color: #222; }
+      .ps-app.light-theme .mob-nav-btn.active, .ps-app.light-theme .mob-nav-btn.open { color: #0056b3; background: rgba(0,102,204,0.12); }
+      .mob-nav-label { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+      .mob-subsheet {
+        display: none;
+        position: fixed;
+        left: 8px; right: 8px; bottom: 64px;
+        background: #2b2b2b;
+        border: 1px solid #4c4c4c;
+        border-radius: 6px;
+        box-shadow: 0 10px 28px rgba(0,0,0,0.72);
+        z-index: 4300;
+        padding: 8px;
+      }
+      .mob-subsheet.open { display: block; }
+      .ps-app.light-theme .mob-subsheet { background: #f3f3f3; border-color: #bdbdbd; color: #1b1b1b; }
+      .mob-subsheet-head {
+        display: flex; align-items: center; justify-content: space-between;
+        font-size: 11px; font-weight: 700; color: var(--ps-cyan);
+        padding: 2px 6px 7px; border-bottom: 1px solid #404040; margin-bottom: 6px;
+      }
+      .ps-app.light-theme .mob-subsheet-head { color: #0056b3; border-bottom-color: #d0d0d0; }
+      .mob-subsheet-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+      .mob-subsheet-grid.cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .mob-sheet-btn {
+        display: flex; align-items: center; justify-content: center; gap: 6px;
+        padding: 9px 8px; border-radius: 4px;
+        background: #3a3a3a; border: 1px solid #525252;
+        color: #f2f2f2; font-size: 11.5px; font-weight: 600; text-align: center;
+      }
+      .mob-sheet-btn:hover, .mob-sheet-btn.active { background: var(--accent-blue); border-color: #0b57b7; color: #fff; }
+      .ps-app.light-theme .mob-sheet-btn { background: #ffffff; border-color: #b5b5b5; color: #1b1b1b; }
+      .ps-app.light-theme .mob-sheet-btn.active { background: #0066cc; border-color: #0056b3; color: #fff; }
+    }
+
+    @media (max-width: 980px) {
+      .ps-menu-nav { display: flex; max-width: 44vw; }
+      .ps-menu-trigger { padding: 5px 6px; font-size: 11px; }
+      .mob-toggle-btn { display: inline-flex; }
+      .ps-workspace { margin-left: 0; border-left: none; }
+      .ps-toolbar { position: fixed; top: var(--menu-h); bottom: 0; left: 0; transform: translateX(-100%); transition: transform 0.2s; -webkit-overflow-scrolling: touch; }
+      .ps-toolbar.mob-open { transform: translateX(0); }
+      .ps-sidebar { position: fixed; top: var(--menu-h); bottom: 0; right: 0; width: min(290px, 84vw); transform: translateX(100%); transition: transform 0.2s; -webkit-overflow-scrolling: touch; }
+      .ps-sidebar.mob-open { transform: translateX(0); }
+      .ps-search-box { width: 140px; }
+      .ps-search-box:focus-within { width: min(220px, calc(100vw - 175px)); }
+      .footer-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+      .footer-col.brand-col { grid-column: 1 / -1; }
+    }
+    @media (max-width: 600px) {
+      .ps-menubar { padding: 0 5px; gap: 3px; }
+      .ps-brand { margin-right: 2px; }
+      .ps-brand-text { display: none; }
+      .menu-scroll-wrap { max-width: 44vw; }
+      .menu-scroll-btn { display: inline-flex; }
+      .ps-menu-nav { display: flex; max-width: calc(44vw - 20px); gap: 0; }
+      .ps-menu-trigger { padding: 5px 4px; font-size: 10.5px; }
+      .top-reading-btn { padding: 0; width: 26px; height: 26px; justify-content: center; }
+      .top-reading-btn svg { flex-shrink: 0; }
+      .top-reading-btn span { display: none; }
+      .ps-search-box { width: 92px; padding: 3px 5px; }
+      .ps-search-box:focus-within { width: min(170px, calc(100vw - 140px)); }
+      .ps-optionsbar { height: auto; min-height: var(--options-h); padding: 4px 6px; }
+      .artboard-hero { padding: 16px; }
+      .artboard-hero h1 { font-size: 19px; }
+      .home-filter-bar { padding: 8px 12px; gap: 6px; } .hf-select { min-width: 120px; padding: 4px 7px; font-size: 11px; } .post-grid { padding: 12px 12px 16px; gap: 14px; grid-template-columns: 1fr; }
+      .post-header, .post-body { padding: 14px 16px; }
+      .post-prev-next { grid-template-columns: 1fr; }
+      .fab-stack { right: 10px; bottom: 112px; gap: 8px; }
+      .fab-btn, .btt-btn { width: 38px; height: 38px; }
+      .btt-ring { width: 38px; height: 38px; }
+      .ai-drawer { right: 10px; bottom: 164px; width: calc(100vw - 20px); max-width: none; height: 340px; }
+      .ps-footer { padding: 16px 12px 22px; }
+      .footer-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+      .footer-col.brand-col { grid-column: 1 / -1; }
+      .footer-col h4 { font-size: 11px; }
+      .footer-col ul { font-size: 10.5px; }
+      .social-3d-row { justify-content: center; }
+      .footer-bottom { flex-direction: column; align-items: center; text-align: center; padding-bottom: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="ps-splash" id="psSplash">
+    <div class="splash-card">
+      <div class="splash-ps-logo">Ps</div>
+      <div class="splash-brand">PSTutsTamil</div>
+      <div class="splash-status">Loading Workspace...</div>
+      <div class="splash-bar"><div class="splash-bar-fill"></div></div>
+    </div>
+  </div>
+
+  <svg class="svg-sprite-host" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18v2H3V6zm0 5h18v2H3v-2zm0 5h18v2H3v-2z"/></symbol>
+    <symbol id="i-panel" viewBox="0 0 24 24"><path d="M3 4h18v16H3V4zm12 2v12h4V6h-4zM5 6v12h8V6H5z"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M18 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2zM6 4h5v8l-2.5-1.5L6 12V4z"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0-5h1v3h-1V2zm0 17h1v3h-1v-3zM4.22 5.64l.71-.71 2.12 2.12-.71.71-2.12-2.12zm12.73 12.73l.71-.71 2.12 2.12-.71.71-2.12-2.12zM2 12h3v1H2v-1zm17 0h3v1h-3v-1zM4.93 19.07l2.12-2.12.71.71-2.12 2.12-.71-.71zM16.95 6.34l2.12-2.12.71.71-2.12 2.12-.71-.71z"/></symbol>
+    <symbol id="i-search" viewBox="0 0 32 32">
+      <ellipse cx="16" cy="28.5" rx="10" ry="2.2" fill="rgba(0,0,0,0.42)"/>
+      <circle cx="14" cy="14" r="8.5" fill="none" stroke="url(#g3d-dl-arrow)" stroke-width="4.2"/>
+      <circle cx="11.5" cy="11.2" r="2.2" fill="rgba(255,255,255,0.45)"/>
+      <line x1="20.2" y1="20.2" x2="26.5" y2="26.5" stroke="url(#g3d-tool-handle)" stroke-width="4.8" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-move" viewBox="0 0 24 24"><path d="M12 2L8 6h3v5H6V8l-4 4 4 4v-3h5v5H8l4 4 4-4h-3v-5h5v3l4-4-4-4v3h-5V6h3z"/></symbol>
+    <symbol id="artboard-tool" viewBox="-547.85 12.95 37.17 30.89">
+    <path style="fill:none;stroke:currentColor;stroke-width:4.18;stroke-linejoin:round" d="m -848.74543,799.74659 c -1.14908,0 -5.26909,0 -4.43317,0 1.47775,0 2.95542,0 4.43317,0 z" transform="matrix(0.5325 0 0 0.5325 -91.39 -404.85)"/>
+    <path style="fill:none;stroke:currentColor;stroke-width:4.18;stroke-linejoin:round" d="m -812.48832,802.90101 v 11.44058 h 14.73707 c -4.91237,-3.8135 -9.82471,-7.62708 -14.73707,-11.44058 z m 20.69287,12.34537 0.61872,23.61732 h -50.86231 v -38.22917 h 27.99801 c 8.24956,5.26302 14.63706,9.98987 22.24558,14.61185 z" transform="matrix(0.5325 0 0 0.5325 -91.39 -404.85)"/>
+    <path style="fill:none;stroke:currentColor;stroke-width:4.18;stroke-linejoin:round" d="m -842.38713,792.90251 c 0,-1.14906 0,-5.26908 0,-4.43315 0,1.47774 0,2.95541 0,4.43315 z" transform="matrix(0.5325 0 0 0.5325 -91.39 -404.85)"/>
+    <path style="fill:none;stroke:currentColor;stroke-width:4.18;stroke-linejoin:round" d="m -848.91539,800.44819 c -1.14906,0 -5.26908,0 -4.43315,0 1.47773,0 2.9554,0 4.43315,0 z" transform="matrix(0.5325 0 0 0.5325 -91.39 -404.85)"/>
+  </symbol>
+    <symbol id="i-marquee" viewBox="0 0 24 24"><path d="M3 5h2V3H3v2zm4 0h2V3H7v2zm4 0h2V3h-2v2zm4 0h2V3h-2v2zm4-2v2h2V3h-2zM3 9h2V7H3v2zm16 0h2V7h-2v2zM3 13h2v-2H3v2zm16 0h2v-2h-2v2zM3 17h2v-2H3v2zm16 0h2v-2h-2v2zM3 21h2v-2H3v2zm4 0h2v-2H7v2zm4 0h2v-2h-2v2zm4 0h2v-2h-2v2zm4 0h2v-2h-2v2z"/></symbol>
+    <symbol id="i-lasso" viewBox="0 0 24 24"><path d="M12 4C7 4 3 7.1 3 11c0 2.6 1.8 4.8 4.4 6 .1 1.6-.6 3-1.4 3.8 1.5-.1 3-.8 3.9-2.2.7.1 1.4.2 2.1.2 5 0 9-3.1 9-7s-4-7.8-9-7.8zm0 12c-3.9 0-7-2.2-7-5s3.1-5 7-5 7 2.2 7 5-3.1 5-7 5z"/></symbol>
+    <symbol id="i-wand" viewBox="0 0 24 24"><path d="M7.5 5.6L10 7 8.6 4.5 10 2 7.5 3.4 5 2l1.4 2.5L5 7l2.5-1.4zm12 9.8L17 14l1.4 2.5L17 19l2.5-1.4L22 19l-1.4-2.5L22 14l-2.5 1.4zM14.37 7.29a1 1 0 0 0-1.41 0L1.29 18.96a1 1 0 0 0 0 1.41l2.34 2.34a1 1 0 0 0 1.41 0L16.7 11.05a1 1 0 0 0 0-1.41l-2.33-2.35z"/></symbol>
+    <symbol id="i-crop" viewBox="0 0 24 24"><path d="M17 15h2V7c0-1.1-.9-2-2-2H9v2h8v8zM7 17V1H5v4H1v2h4v10c0 1.1.9 2 2 2h10v4h2v-4h4v-2H7z"/></symbol>
+    <symbol id="i-eyedrop" viewBox="0 0 24 24"><path d="M20.71 5.63l-2.34-2.34a1 1 0 0 0-1.41 0l-3.12 3.12-1.93-1.91-1.41 1.41 1.42 1.42L3 16.25V21h4.75l8.92-8.92 1.42 1.42 1.41-1.41-1.92-1.92 3.12-3.12c.4-.4.4-1.03.01-1.42z"/></symbol>
+    <symbol id="i-heal" viewBox="0 0 24 24"><path d="M17.73 12.02l3.98-3.98a1 1 0 0 0 0-1.41l-4.34-4.34a1 1 0 0 0-1.41 0l-3.98 3.98L8 2.29a1 1 0 0 0-1.41 0L2.25 6.63a1 1 0 0 0 0 1.41l3.98 3.98-3.98 3.98a1 1 0 0 0 0 1.41l4.34 4.34a1 1 0 0 0 1.41 0l3.98-3.98 3.98 3.98a1 1 0 0 0 1.41 0l4.34-4.34a1 1 0 0 0 0-1.41l-3.98-3.98z"/></symbol>
+    <symbol id="i-patch" viewBox="0 0 24 24"><path d="M19.5 4.5c-2-2-5.2-2-7.2 0l-7.8 7.8c-2 2-2 5.2 0 7.2s5.2 2 7.2 0l7.8-7.8c2-2 2-5.2 0-7.2z"/></symbol>
+    <symbol id="i-brush" viewBox="0 0 24 24"><path d="M7 14c-1.66 0-3 1.34-3 3 0 1.31-1.16 2-2 2 .92 1.22 2.49 2 4 2 2.21 0 4-1.79 4-4 0-1.66-1.34-3-3-3zm13.71-9.37l-1.34-1.34a1 1 0 0 0-1.41 0L9 12.25 11.75 15l8.96-8.96a1 1 0 0 0 0-1.41z"/></symbol>
+    <symbol id="i-clone" viewBox="0 0 24 24"><path d="M16 3H8C6.9 3 6 3.9 6 5v3h2V5h8v3h2V5c0-1.1-.9-2-2-2zM5 10c-1.1 0-2 .9-2 2v5h2v3h14v-3h2v-5c0-1.1-.9-2-2-2H5z"/></symbol>
+    <symbol id="i-history" viewBox="0 0 24 24"><path d="M13 3a9 9 0 0 0-9 9H1l3.89 3.89.07.14L9 12H6c0-3.87 3.13-7 7-7s7 3.13 7 7-3.13 7-7 7c-1.93 0-3.68-.79-4.94-2.06l-1.42 1.42A8.95 8.95 0 0 0 13 21a9 9 0 0 0 0-18z"/></symbol>
+    <symbol id="i-eraser" viewBox="0 0 24 24"><path d="M16.24 3.56l4.95 4.94a2 2 0 0 1 0 2.84L12 20.53a4 4 0 0 1-5.66 0L2.81 17a2 2 0 0 1 0-2.84l10.6-10.6a2 2 0 0 1 2.83 0z"/></symbol>
+    <symbol id="i-gradient" viewBox="0 0 24 24"><path d="M11 9h2v2h-2V9zm-2 2h2v2H9v-2zm4 0h2v2h-2v-2zm2-2h2v2h-2V9zM7 9h2v2H7V9zm12-6H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2z"/></symbol>
+    <symbol id="i-blur" viewBox="0 0 24 24"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></symbol>
+    <symbol id="i-dodge" viewBox="0 0 24 24"><path d="M15 4a5 5 0 1 0 4.58 7H22v-2h-2.42A5 5 0 0 0 15 4z"/></symbol>
+    <symbol id="i-pen" viewBox="0 0 47 52"><g fill="currentColor"><path d="M22 1h2v1h-2zM21 2h4v1h-4zM20 3h6v1h-6zM19 4h8v1h-8zM18 5h10v1h-10zM17 6h12v1h-12zM16 7h14v1h-14zM15 8h16v1h-16zM20 9h6v1h-6zM20 10h6v1h-6zM20 11h6v1h-6zM20 12h6v1h-6zM20 13h6v1h-6zM20 14h6v1h-6zM8 15h1v1h-1zM20 15h6v1h-6zM37 15h1v1h-1zM7 16h2v1h-2zM20 16h6v1h-6zM37 16h2v1h-2zM6 17h3v1h-3zM20 17h6v1h-6zM37 17h3v1h-3zM5 18h4v1h-4zM20 18h6v1h-6zM37 18h4v1h-4zM4 19h5v1h-5zM20 19h6v1h-6zM37 19h5v1h-5zM3 20h40v1h-40zM2 21h42v1h-42zM1 22h44v1h-44zM1 23h44v1h-44zM2 24h42v1h-42zM3 25h40v1h-40zM4 26h5v1h-5zM20 26h6v1h-6zM37 26h5v1h-5zM5 27h4v1h-4zM20 27h6v1h-6zM37 27h4v1h-4zM6 28h3v1h-3zM20 28h6v1h-6zM37 28h3v1h-3zM7 29h2v1h-2zM20 29h6v1h-6zM37 29h2v1h-2zM8 30h1v1h-1zM20 30h6v1h-6zM37 30h1v1h-1zM20 31h6v1h-6zM20 32h6v1h-6zM20 33h6v1h-6zM20 34h6v1h-6zM20 35h6v1h-6zM20 36h6v1h-6zM15 37h16v1h-16zM16 38h14v1h-14zM17 39h12v1h-12zM18 40h10v1h-10zM19 41h8v1h-8zM20 42h6v1h-6zM21 43h4v1h-4zM22 44h2v1h-2z"/><path d="M45 44h1v1h-1zM44 45h2v1h-2zM43 46h3v1h-3zM42 47h4v1h-4zM41 48h5v1h-5zM40 49h6v1h-6zM39 50h7v1h-7z"/></g></symbol>
+    <symbol id="i-type" viewBox="0 0 24 24"><path d="M5 4v3h5.5v12h3V7H19V4z"/></symbol>
+    <symbol id="i-path" viewBox="0 0 24 24"><path d="M7 2l12 11.2-5.8.5 3.3 7.3-2.2 1-3.2-7.4-4.4 4V2z"/></symbol>
+    <symbol id="i-rect" viewBox="0 0 24 24"><path d="M3 5v14h18V5H3zm16 12H5V7h14v10z"/></symbol>
+    <symbol id="i-hand" viewBox="0 0 24 24"><path d="M21 7c0-1.1-.9-2-2-2s-2 .9-2 2v4h-1V4c0-1.1-.9-2-2-2s-2 .9-2 2v7h-1V3c0-1.1-.9-2-2-2S7 1.9 7 3v8H6V6c0-1.1-.9-2-2-2S2 4.9 2 6v9c0 4.4 3.6 8 8 8h3c4.4 0 8-3.6 8-8V7z"/></symbol>
+    <symbol id="i-zoom" viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></symbol>
+    <symbol id="i-quickmask" viewBox="0 0 24 24"><path d="M4 4h16v16H4V4zm2 2v12h12V6H6zm6 2a4 4 0 1 1 0 8 4 4 0 0 1 0-8z"/></symbol>
+    <symbol id="i-screenmode" viewBox="0 0 24 24"><path d="M3 4h18v16H3V4zm2 2v12h14V6H5zm2 2h4v2H9v2H7V8zm10 8h-4v-2h2v-2h2v4z"/></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24"><path d="M12 22a2 2 0 0 0 2-2h-4a2 2 0 0 0 2 2zm6-6v-5c0-3.07-1.64-5.64-4.5-6.32V4a1.5 1.5 0 0 0-3 0v.68C7.63 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2z"/></symbol>
+    <symbol id="i-ai" viewBox="0 0 24 24"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 16.8l-6.2 4.5 2.4-7.4L2 9.4h7.6L12 2z"/></symbol>
+    <symbol id="i-mic" viewBox="0 0 24 24"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3z"/></symbol>
+    <symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M17 3H7a2 2 0 0 0-2 2v16l7-3 7 3V5a2 2 0 0 0-2-2z"/></symbol>
+    <symbol id="i-yt" viewBox="0 0 24 24"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2V17.8a3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1V6.2zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></symbol>
+    <symbol id="i-ig" viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.2.1 4.7 1.7 4.8 4.8.1 1.2.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.1-1.7 4.7-4.8 4.8-1.2.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.1-.1-4.7-1.7-4.8-4.8-.1-1.2-.1-1.6-.1-4.8s0-3.6.1-4.8c.1-3.1 1.7-4.7 4.8-4.8 1.2-.1 1.6-.1 4.8-.1z"/></symbol>
+    <symbol id="i-fb" viewBox="0 0 24 24"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14L14 2c-2.8 0-4 1.66-4 4.7v2.8H7v4h3V22h4v-8.5z"/></symbol>
+    <symbol id="i-tg" viewBox="0 0 24 24"><path d="M9.78 18.65l.28-4.23 7.68-6.92L7.74 13.3 3.64 12l16.92-7.46L19.4 17.35l-6.8-1.05-2.82 2.35z"/></symbol>
+    <defs>
+      <!-- 3D Home Gradients -->
+      <linearGradient id="g3d-home-roof" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#ff8a65"/><stop offset="100%" stop-color="#d84315"/></linearGradient>
+      <linearGradient id="g3d-home-wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#fff8e1"/><stop offset="100%" stop-color="#d7ccc8"/></linearGradient>
+      <linearGradient id="g3d-home-door" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#4fc3f7"/><stop offset="100%" stop-color="#0277bd"/></linearGradient>
+      <!-- 3D Tools Gradients -->
+      <linearGradient id="g3d-tool-metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#eceff1"/><stop offset="50%" stop-color="#90a4ae"/><stop offset="100%" stop-color="#455a64"/></linearGradient>
+      <linearGradient id="g3d-tool-handle" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#ffd54f"/><stop offset="100%" stop-color="#ef6c00"/></linearGradient>
+      <!-- 3D Tutorials/Book Gradients -->
+      <linearGradient id="g3d-layer-top" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#64b5f6"/><stop offset="100%" stop-color="#1976d2"/></linearGradient>
+      <linearGradient id="g3d-layer-mid" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#b388ff"/><stop offset="100%" stop-color="#5e35b1"/></linearGradient>
+      <linearGradient id="g3d-layer-bot" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#4dd0e1"/><stop offset="100%" stop-color="#00838f"/></linearGradient>
+      <!-- 3D Level/Chart Gradients -->
+      <linearGradient id="g3d-lvl-1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#69f0ae"/><stop offset="100%" stop-color="#00a152"/></linearGradient>
+      <linearGradient id="g3d-lvl-2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#ffd740"/><stop offset="100%" stop-color="#ff8f00"/></linearGradient>
+      <linearGradient id="g3d-lvl-3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#ff6e40"/><stop offset="100%" stop-color="#c62828"/></linearGradient>
+      <!-- 3D Download Gradients -->
+      <linearGradient id="g3d-dl-arrow" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#80d8ff"/><stop offset="100%" stop-color="#0091ea"/></linearGradient>
+      <linearGradient id="g3d-dl-tray" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#b0bec5"/><stop offset="100%" stop-color="#37474f"/></linearGradient>
+      <!-- 3D Top Arrow Gradients -->
+      <linearGradient id="g3d-top-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#00e5ff"/><stop offset="100%" stop-color="#2962ff"/></linearGradient>
+    </defs>
+    <!-- 3D Isometric House -->
+    <symbol id="i-home" viewBox="0 0 32 32">
+      <ellipse cx="16" cy="28" rx="11" ry="2.6" fill="rgba(0,0,0,0.45)"/>
+      <path d="M7 15v10.5c0 .8.6 1.5 1.4 1.5h15.2c.8 0 1.4-.7 1.4-1.5V15L16 8z" fill="url(#g3d-home-wall)"/>
+      <path d="M16 8l9 7v10.5c0 .8-.6 1.5-1.4 1.5H16V8z" fill="rgba(0,0,0,0.12)"/>
+      <rect x="13" y="18.5" width="6" height="8.5" rx="2.2" fill="url(#g3d-home-door)"/>
+      <circle cx="17.5" cy="23" r=".7" fill="#fff"/>
+      <path d="M3.5 16L16 5l12.5 11a1.4 1.4 0 0 1-1.9 2L16 8.8 5.4 18a1.4 1.4 0 0 1-1.9-2z" fill="url(#g3d-home-roof)"/>
+      <path d="M16 5l12.5 11-.8 1L16 7.1z" fill="rgba(255,255,255,0.35)"/>
+      <rect x="21" y="7" width="3.2" height="5" rx=".8" fill="#bf360c"/>
+    </symbol>
+    <!-- 3D Crossed Wrench & Screwdriver -->
+    <symbol id="i-tools" viewBox="0 0 32 32">
+      <ellipse cx="16" cy="28.5" rx="10" ry="2.2" fill="rgba(0,0,0,0.42)"/>
+      <path d="M23.5 6.5l2 2-12 12-2-2z" fill="url(#g3d-tool-metal)"/>
+      <rect x="6" y="19" width="7" height="5" rx="2" transform="rotate(-45 9.5 21.5)" fill="url(#g3d-tool-handle)"/>
+      <path d="M9.8 6.2a5.5 5.5 0 0 1 6.7 1.1c1 1.2 1.2 2.9.6 4.3l8.5 8.5a2 2 0 0 1-2.8 2.8l-8.5-8.5c-1.4.6-3.1.4-4.3-.6a5.5 5.5 0 0 1-1.1-6.7l3 3 2.5-2.5z" fill="url(#g3d-tool-metal)"/>
+      <path d="M14.5 12.5l9 9" stroke="rgba(255,255,255,0.55)" stroke-width="1" stroke-linecap="round"/>
+    </symbol>
+    <!-- 3D Floating Stacked Cards (Tutorials) -->
+    <symbol id="i-layers" viewBox="0 0 32 32">
+      <ellipse cx="16" cy="28.5" rx="10.5" ry="2.2" fill="rgba(0,0,0,0.42)"/>
+      <path d="M16 17.5l11 5-11 5-11-5z" fill="url(#g3d-layer-bot)"/>
+      <path d="M5 22.5l11 5v1.4l-11-5z" fill="#005662"/>
+      <path d="M16 11.5l11 5-11 5-11-5z" fill="url(#g3d-layer-mid)"/>
+      <path d="M5 16.5l11 5v1.3l-11-5z" fill="#311b92"/>
+      <path d="M16 5l11 5-11 5-11-5z" fill="url(#g3d-layer-top)"/>
+      <path d="M16 5l11 5-11 5z" fill="rgba(255,255,255,0.22)"/>
+      <path d="M5 10l11 5v1.4l-11-5z" fill="#0d47a1"/>
+    </symbol>
+    <!-- 3D Glossy Level Bars (Exp.Level) -->
+    <symbol id="i-signal" viewBox="0 0 32 32">
+      <ellipse cx="16" cy="28.5" rx="11" ry="2.2" fill="rgba(0,0,0,0.42)"/>
+      <rect x="4" y="18" width="6.2" height="9" rx="1.8" fill="url(#g3d-lvl-1)"/>
+      <rect x="5" y="19" width="1.6" height="6.5" rx=".8" fill="rgba(255,255,255,0.45)"/>
+      <rect x="12.9" y="12" width="6.2" height="15" rx="1.8" fill="url(#g3d-lvl-2)"/>
+      <rect x="13.9" y="13" width="1.6" height="12.5" rx=".8" fill="rgba(255,255,255,0.45)"/>
+      <rect x="21.8" y="5" width="6.2" height="22" rx="1.8" fill="url(#g3d-lvl-3)"/>
+      <rect x="22.8" y="6" width="1.6" height="19.5" rx=".8" fill="rgba(255,255,255,0.45)"/>
+    </symbol>
+    <!-- 3D Floating Arrow & Tray (Downloads) -->
+    <symbol id="i-download" viewBox="0 0 32 32">
+      <ellipse cx="16" cy="28.5" rx="11" ry="2.2" fill="rgba(0,0,0,0.42)"/>
+      <rect x="4.5" y="20.5" width="23" height="6" rx="2.5" fill="url(#g3d-dl-tray)"/>
+      <rect x="7" y="22.2" width="18" height="1.5" rx=".75" fill="#102027"/>
+      <path d="M13 4.5h6v9h4.2L16 21.8 8.8 13.5H13z" fill="url(#g3d-dl-arrow)"/>
+      <path d="M13 4.5h2.4v9H13z" fill="rgba(255,255,255,0.4)"/>
+    </symbol>
+    <!-- 3D Crisp Rounded Pill Up Arrow (Back to Top) -->
+    <symbol id="i-arrow-up" viewBox="0 0 32 32">
+      <ellipse cx="16" cy="28.5" rx="10.5" ry="2.2" fill="rgba(0,0,0,0.48)"/>
+      <rect x="4" y="4.5" width="24" height="22" rx="7" fill="#0d47a1"/>
+      <rect x="4" y="3" width="24" height="21" rx="7" fill="url(#g3d-top-bg)"/>
+      <rect x="5.5" y="4.5" width="21" height="9" rx="5" fill="rgba(255,255,255,0.22)"/>
+      <path d="M16 7.5l8 8.5h-4.5v5.5h-7V16H8z" fill="#003c8f" transform="translate(0,1.2)"/>
+      <path d="M16 7.5l8 8.5h-4.5v5.5h-7V16H8z" fill="#ffffff"/>
+    </symbol>
+  </svg>
+
+  <div class="ps-app" id="psApp">
+    <header class="ps-menubar" id="psMenubar">
+      <div class="ps-menu-left">
+        <button class="mob-toggle-btn" onclick="toggleMobDrawer('toolbar')" title="Open Toolbar"><svg class="ico-16"><use href="#i-menu"></use></svg></button>
+        <div class="ps-brand" onclick="openTab('home')"><span class="ps-logo-box">Ps</span><span class="ps-brand-text">PSTUTS<span>TAMIL.COM</span></span></div>
+        <div class="menu-scroll-wrap" id="menuScrollWrap">
+          <ul class="ps-menu-nav" id="topMenuNav"></ul>
+          <button type="button" class="menu-scroll-btn" id="menuScrollBtn" title="More menus" aria-label="Scroll menus right" onclick="scrollMenuNavRight()">&rsaquo;</button>
+        </div>
+      </div>
+      <div class="ps-menu-right">
+        <button class="top-reading-btn" id="themeToggleBtn" onclick="toggleThemeMode()" title="Switch Dark / Light Theme"><svg class="ico-13" id="themeIcon" style="fill:currentColor;"><use href="#i-moon"></use></svg><span>Dark</span></button>
+        <button class="top-reading-btn" id="topReadingBtn" onclick="toggleReadingMode()"><svg class="ico-13"><use href="#i-book"></use></svg><span>Reading Mode</span></button>
+        <div class="ps-search-wrap">
+          <div class="ps-search-box">
+            <svg class="ico-14"><use href="#i-search"></use></svg>
+            <input type="text" id="liveSearchInput" placeholder="Search Ctrl+J, V, B, P..." autocomplete="off" />
+          </div>
+          <div class="ps-search-results" id="liveSearchResults"></div>
+        </div>
+        <button class="mob-toggle-btn" onclick="toggleMobDrawer('sidebar')" title="Open Right Panel"><svg class="ico-16"><use href="#i-panel"></use></svg></button>
+      </div>
+    </header>
+
+    <div class="ps-optionsbar" id="optionsBar"></div>
+
+    <div class="ps-main">
+      <div class="mob-backdrop" id="mobBackdrop" onclick="closeMobDrawers();closeMobSheet();"></div>
+      <aside class="ps-toolbar" id="psToolbar">
+        <div class="toolbar-col-toggle"><button class="col-toggle-btn" id="colToggleBtn" onclick="toggleToolbarCols()">&laquo;</button></div>
+        <div class="toolbar-grip"></div>
+        <div class="tools-grid" id="toolbarGrid"></div>
+        <div class="toolbar-colors coming-next-tool" id="toolbarColorsBox" onmouseenter="showModeTooltip(event,'colors')" onmouseleave="hideToolTooltip()">
+          <div class="swatch-controls">
+            <button type="button" class="swatch-mini-btn" data-color-action="reset">D</button>
+            <button type="button" class="swatch-mini-btn" data-color-action="swap">&#8646;</button>
+          </div>
+          <div class="swatch-box-wrap coming-next-icon-blur">
+            <div class="sw-bg" id="swBg" data-color-action="bg" title="Background Color"></div>
+            <div class="sw-fg" id="swFg" data-color-action="fg" title="Foreground Color"></div>
+          </div>
+        </div>
+        <div class="toolbar-modes">
+          <button type="button" class="mode-btn coming-next-tool coming-next-icon-blur" id="quickMaskBtn" onmouseenter="showModeTooltip(event,'quickmask')" onmouseleave="hideToolTooltip()" aria-label="Edit in Quick Mask Mode (Q)">
+            <svg class="ico-19"><use href="#i-quickmask"></use></svg>
+          </button>
+          <button type="button" class="mode-btn has-sub coming-next-tool coming-next-icon-blur" id="screenModeBtn" onmouseenter="if(!flyout.classList.contains('open'))showModeTooltip(event,'screenmode')" onmouseleave="hideToolTooltip()" aria-label="Change Screen Mode (F)">
+            <svg class="ico-19"><use href="#i-screenmode"></use></svg>
+          </button>
+        </div>
+      </aside>
+
+      <main class="ps-workspace">
+        <div class="ps-tabs-bar-wrap">
+          <nav class="ps-tabs-bar" id="tabsBar"></nav>
+          <button class="tabs-overflow-btn" id="tabsOverflowBtn" title="More open tabs" onclick="toggleTabsOverflow(event)">&raquo;</button>
+        </div>
+        <div class="ps-canvas-scroll" id="canvasScroll">
+          <div id="tabContentArea">
+            <article class="ps-artboard" style="padding:20px 24px;">
+              <h1>Adobe Photoshop CC 2019 Tutorials in Tamil &amp; English</h1>
+              <p>Welcome to PSTUTSTAMIL.COM. Explore step-by-step tutorials for color grading, skin retouching, layer masking, Tamil fonts, plug-ins, and essential Photoshop shortcuts.</p>
+              <ul>
+                <li><a href="https://www.pstutstamil.com/2026/12/cinematic-teal-orange-color-grading-tamil.html">Cinematic Teal &amp; Orange Color Grading in Tamil</a></li>
+                <li><a href="https://www.pstutstamil.com/2026/12/pro-skin-retouching-frequency-separation.html">Pro Skin Retouching with Frequency Separation</a></li>
+                <li><a href="https://www.pstutstamil.com/2026/12/master-layer-masking-hair-cutouts.html">Master Layer Masking &amp; Hair Cutouts Quickly</a></li>
+                <li><a href="https://www.pstutstamil.com/2026/12/best-tamil-stylish-fonts-pack.html">Best Tamil Stylish Fonts Pack for Poster Design</a></li>
+                <li><a href="https://www.pstutstamil.com/2026/12/top-free-photoshop-plugins.html">Top Free Photoshop Plug-ins for Fast Editing</a></li>
+                <li><a href="https://www.pstutstamil.com/2026/12/50-essential-photoshop-shortcuts.html">50+ Essential Photoshop Shortcuts Cheat Sheet</a></li>
+              </ul>
+            </article>
+          </div>
+          <footer class="ps-footer">
+            <div class="footer-grid">
+              <div class="footer-col brand-col">
+                <div class="ps-brand" style="margin-bottom:8px;"><span class="ps-logo-box">Ps</span><span class="ps-brand-text">PSTUTS<span>TAMIL.COM</span></span></div>
+                <p>Learn Adobe Photoshop CC 2019 in Tamil &amp; English with full nested menus and workspace.</p>
+              </div>
+              <div class="footer-col"><h4>Tutorials</h4><ul><li><a onclick="openTab('home')">Welcome Home</a></li><li><a onclick="openTab('post-color')">Color Grading</a></li><li><a onclick="openTab('post-skin')">Skin Retouching</a></li><li><a onclick="openTab('post-mask')">Layer Masking</a></li></ul></div>
+              <div class="footer-col"><h4>Top Tools</h4><ul><li><a onclick="selectTool('move')">Move Tool (V)</a></li><li><a onclick="selectTool('brush')">Brush Tool (B)</a></li><li><a onclick="selectTool('pen')">Pen Tool (P)</a></li><li><a onclick="selectTool('patch')">Patch Tool (J)</a></li></ul></div>
+              <div class="footer-col"><h4>Community</h4><ul><li><a onclick="openModal('subModal')">Subscribe Alerts</a></li><li><a onclick="toggleAI(event)">AI Tamil Assistant</a></li><li><a onclick="openModal('loginModal')">Saved Bookmarks</a></li></ul></div>
+            </div>
+            <div class="social-3d-row" style="justify-content:center;margin:4px 0 12px;">
+              <a class="social-3d s-ig" href="#ig" onclick="showToast('Instagram: @PSTUTSTAMIL');return false;"><svg class="ico-21"><use href="#i-ig"></use></svg></a>
+              <a class="social-3d s-fb" href="#fb" onclick="showToast('Facebook: PSTUTSTAMIL');return false;"><svg class="ico-21"><use href="#i-fb"></use></svg></a>
+              <a class="social-3d s-yt" href="#yt" onclick="showToast('YouTube: @PSTUTSTAMIL');return false;"><svg class="ico-21"><use href="#i-yt"></use></svg></a>
+              <a class="social-3d s-tg" href="#tg" onclick="showToast('Telegram: @PSTUTSTAMIL');return false;"><svg class="ico-21"><use href="#i-tg"></use></svg></a>
+            </div>
+            <div class="footer-bottom"><span>&copy; 2026 PSTUTSTAMIL.COM</span><span>v31 Workspace</span></div>
+          </footer>
+        </div>
+      </main>
+
+      <aside class="ps-sidebar" id="psSidebar">
+        <div class="ps-panel"><div class="ps-panel-header"><span>Featured Posts</span><span>&#9733;</span></div><div class="ps-panel-body" id="featuredList"></div></div>
+        <div class="ps-panel"><div class="ps-panel-header"><span>Related Posts</span><span>&#8801;</span></div><div class="ps-panel-body" id="relatedList"></div></div>
+        <div class="ps-panel"><div class="ps-panel-header"><span>Daily Tips</span><span>&#9889;</span></div><div class="ps-panel-body" id="dailyTipsPanel"></div></div>
+        <div class="ps-panel" style="flex:1;"><div class="ps-panel-header"><span>Quick Quiz</span><span>?</span></div><div class="ps-panel-body" id="quizPanel"></div></div>
+      </aside>
+    </div>
+
+    <footer class="ps-statusbar">
+      <span id="statusLeft">100% • Doc: Welcome.psd (RGB/8)</span>
+      <span>PSTUTSTAMIL.COM • v31</span>
+    </footer>
+  </div>
+
+  <div class="mob-subsheet" id="mobSubsheet" role="dialog" aria-label="Mobile menu options"></div>
+  <nav class="mob-bottom-nav" id="mobBottomNav" aria-label="Mobile navigation">
+    <button type="button" class="mob-nav-btn active" id="mnavHome" onclick="mobNavHome()">
+      <svg class="ico-16"><use href="#i-home"></use></svg>
+      <span class="mob-nav-label">Home</span>
+    </button>
+    <button type="button" class="mob-nav-btn" id="mnavTools" onclick="mobToggleSheet('tools')">
+      <svg class="ico-16"><use href="#i-tools"></use></svg>
+      <span class="mob-nav-label">Tools</span>
+    </button>
+    <button type="button" class="mob-nav-btn" id="mnavTutorials" onclick="mobToggleSheet('tutorials')">
+      <svg class="ico-16"><use href="#i-layers"></use></svg>
+      <span class="mob-nav-label">Tutorials</span>
+    </button>
+    <button type="button" class="mob-nav-btn" id="mnavSearch" onclick="mobOpenSiteSearch()">
+      <svg class="ico-16"><use href="#i-search"></use></svg>
+      <span class="mob-nav-label">Search</span>
+    </button>
+    <button type="button" class="mob-nav-btn" id="mnavLevel" onclick="mobToggleSheet('level')">
+      <svg class="ico-16"><use href="#i-signal"></use></svg>
+      <span class="mob-nav-label">Exp.Level</span>
+    </button>
+    <button type="button" class="mob-nav-btn" id="mnavDownloads" onclick="mobToggleSheet('downloads')">
+      <svg class="ico-16"><use href="#i-download"></use></svg>
+      <span class="mob-nav-label">Downloads</span>
+    </button>
+  </nav>
+
+  <ul class="ps-menu-popover" id="psMenuPopover"></ul>
+  <ul class="ps-menu-popover" id="psSubMenuPopover"></ul>
+  <ul class="ps-menu-popover" id="psSubSubMenuPopover"></ul>
+  <ul class="ps-menu-popover" id="psSubSubSubMenuPopover"></ul>
+
+  <div class="ps-coming-next-popover" id="psComingNextPopover" role="tooltip">
+    <div class="cn-header"><span class="cn-barrier" aria-hidden="true"></span><span>Coming Next</span></div>
+    <div class="cn-desc">This menu will be available in a future update.</div>
+    <div class="cn-menu-tag" id="cnMenuTag"></div>
+  </div>
+
+  <div class="tabs-overflow-menu" id="tabsOverflowMenu"></div>
+  <div class="subtool-flyout" id="subtoolFlyout"></div>
+  <div class="ps-tooltip" id="psTooltip">
+    <div class="tt-head"><span class="tt-title" id="ttTitle">Move Tool</span><span class="tt-key" id="ttKey">V</span></div>
+    <div class="tt-desc" id="ttDesc"></div>
+  </div>
+
+  <div class="fab-stack">
+    <button class="fab-btn" onclick="openModal('subModal')"><svg class="ico-19"><use href="#i-bell"></use></svg><span class="bell-dot"></span></button>
+    <button class="fab-btn" id="aiFabBtn" onclick="toggleAI(event)"><svg class="ico-19"><use href="#i-ai"></use></svg></button>
+    <button class="btt-btn" onclick="scrollToTop()"><svg class="btt-ring" viewBox="0 0 44 44"><circle class="ring-bg" cx="22" cy="22" r="20"></circle><circle class="ring-prog" id="bttProg" cx="22" cy="22" r="20"></circle></svg><span>^</span></button>
+  </div>
+
+  <div class="ai-drawer" id="aiDrawer">
+    <div class="ai-header">
+      <span class="ai-title"><svg class="ico-14" style="fill:#31A8FF;"><use href="#i-ai"></use></svg> PsTamil AI</span>
+      <div style="display:flex;align-items:center;gap:6px;">
+        <div class="lang-toggle"><button class="lang-btn active" id="langEn" onclick="setAiLang('en-IN')">EN</button><button class="lang-btn" id="langTa" onclick="setAiLang('ta-IN')">தமிழ்</button></div>
+        <button onclick="closeAI()" style="color:#aaa;font-size:15px;">&times;</button>
+      </div>
+    </div>
+    <div class="ai-messages" id="aiMessages"><div class="ai-msg bot">Vanakkam! Ask any PS shortcut or tool.</div></div>
+    <div class="ai-input-bar">
+      <button class="ai-icon-btn" id="aiMicBtn" onclick="startVoiceTyping()"><svg class="ico-15" style="fill:currentColor;"><use href="#i-mic"></use></svg></button>
+      <input type="text" class="ai-input" id="aiInput" placeholder="Ask about PS tools..." onkeydown="if(event.key==='Enter') sendAiMsg()" />
+      <button class="ai-icon-btn" onclick="sendAiMsg()">&#10148;</button>
+    </div>
+  </div>
+
+  <div class="ps-modal-backdrop" id="loginModal" onclick="if(event.target===this) closeModal('loginModal')">
+    <div class="ps-modal"><h3>Sign In</h3><p>Save bookmarks to your workspace.</p><input type="text" class="comment-input" id="loginUser" placeholder="Your name" style="margin-bottom:10px;" /><div style="display:flex;justify-content:flex-end;gap:8px;"><button class="util-btn" onclick="closeModal('loginModal')">Cancel</button><button class="btn-primary" onclick="mockLogin()">Sign In</button></div></div>
+  </div>
+  <div class="ps-modal-backdrop" id="subModal" onclick="if(event.target===this) closeModal('subModal')">
+    <div class="ps-modal"><h3>Subscribe</h3><p>Get new Tamil Photoshop tutorials.</p><input type="email" class="comment-input" id="subEmail" placeholder="you@example.com" style="margin-bottom:10px;" /><div style="display:flex;justify-content:flex-end;gap:8px;"><button class="util-btn" onclick="closeModal('subModal')">Later</button><button class="btn-primary" onclick="submitSubscribe()">Subscribe</button></div></div>
+  </div>
+  <div class="ps-toast" id="psToast"></div>
+
+  <script>
+    const POST_LINKS = {
+      "New...": "https://www.pstutstamil.com/p/new-document.html",
+      "Open...": "https://www.pstutstamil.com/p/open-file.html",
+      "Save As...": "https://www.pstutstamil.com/p/save-as.html",
+      "Free Transform": "https://www.pstutstamil.com/p/free-transform.html",
+      "Levels...": "https://www.pstutstamil.com/p/levels.html",
+      "Curves...": "https://www.pstutstamil.com/p/curves.html",
+      "Hue/Saturation...": "https://www.pstutstamil.com/p/hue-saturation.html",
+      "Gaussian Blur...": "https://www.pstutstamil.com/p/gaussian-blur.html"
+    };
+    const OPEN_DIRECTLY = false;
+    const COMING_NEXT_MENUS = new Set(["Edit","Image","Layer","Type","Select","Filter","3D","View","Window","Help"]);
+
+    const MENUS = {
+      File: [
+        {t:"New...",s:"Ctrl+N"},{t:"Open...",s:"Ctrl+O"},{t:"Browse in Bridge...",s:"Alt+Ctrl+O"},
+        {t:"Open As...",s:"Alt+Shift+Ctrl+O"},{t:"Open as Smart Object..."},
+        {t:"Open Recent",sub:[{t:"Clear Recent File List"}]},
+        {sep:1},{t:"Close",s:"Ctrl+W"},{t:"Close All",s:"Alt+Ctrl+W"},{t:"Close and Go to Bridge...",s:"Shift+Ctrl+W"},
+        {t:"Save",s:"Ctrl+S"},{t:"Save As...",s:"Shift+Ctrl+S"},{t:"Revert",s:"F12"},
+        {sep:1},
+        {t:"Export",sub:[
+          {t:"Quick Export as PNG"},{t:"Export As...",s:"Alt+Shift+Ctrl+W"},{t:"Export Preferences..."},
+          {t:"Save for Web (Legacy)...",s:"Alt+Shift+Ctrl+S"},{sep:1},
+          {t:"Artboards to Files..."},{t:"Artboards to PDF..."},
+          {t:"Layer Comps to Files..."},{t:"Layer Comps to PDF..."},
+          {t:"Layers to Files..."},{t:"Color Lookup Tables..."},{sep:1},
+          {t:"Data Sets as Files..."},{t:"Paths to Illustrator..."},{t:"Render Video..."},{t:"Zoomify..."}
+        ]},
+        {t:"Generate",sub:[{t:"Image Assets",chk:true}]},
+        {t:"Share..."},{t:"Share on Behance..."},{sep:1},
+        {t:"Search Adobe Stock..."},{t:"Place Embedded..."},{t:"Place Linked..."},{t:"Package..."},
+        {sep:1},
+        {t:"Automate",sub:[
+          {t:"Batch..."},{t:"PDF Presentation..."},{t:"Create Droplet..."},
+          {t:"Crop and Straighten Photos"},{t:"Contact Sheet II..."},{t:"Conditional Mode Change..."},
+          {t:"Fit Image..."},{t:"Lens Correction..."},{t:"Merge to HDR Pro..."},{t:"Photomerge..."}
+        ]},
+        {t:"Scripts",sub:[
+          {t:"Image Processor..."},{t:"Delete All Empty Layers"},{t:"Flatten All Layer Effects"},
+          {t:"Flatten All Masks"},{t:"Script Events Manager..."},{t:"Load Files into Stack..."},
+          {t:"Load Multiple DICOM Files..."},{t:"Statistics..."},{t:"Browse..."}
+        ]},
+        {t:"Import",sub:[
+          {t:"Variable Data Sets..."},{t:"Video Frames to Layers..."},{t:"Notes..."},{t:"WIA Support..."}
+        ]},
+        {sep:1},{t:"File Info...",s:"Alt+Shift+Ctrl+I"},{sep:1},
+        {t:"Print...",s:"Ctrl+P"},{t:"Print One Copy",s:"Alt+Shift+Ctrl+P"},{sep:1},{t:"Exit",s:"Ctrl+Q"}
+      ],
+      Edit: [], Image: [], Layer: [], Type: [], Select: [], Filter: [], "3D": [], View: [], Window: [], Help: []
+    };
+
+    const DB = {
+      tools: {
+        move: { name: 'Move Tool', key: 'V', icon: 'i-move', ta: 'Layer மற்றும் Selection-களை நகர்த்த உதவும் (Right-click: Artboard Tool).', controls: [
+          { type: 'check', label: 'Auto-Select', checked: true, post: 'post-mask' },
+          { type: 'select', label: 'Select', items: ['Layer', 'Group'], post: 'post-mask' },
+          { type: 'check', label: 'Show Transform Controls', checked: false, post: 'post-color' },
+          { type: 'btn', label: 'Align Edges', post: 'post-mask' }
+        ], subs: [
+          { label: 'Move Tool', icon: 'i-move', key: 'V', toolId: 'move' },
+          { label: 'Artboard Tool', icon: 'artboard-tool', key: 'V', toolId: 'artboard' }
+        ] },
+        marquee: { name: 'Rectangular Marquee', key: 'M', icon: 'i-marquee', ta: 'செவ்வக அல்லது வட்ட Selection உருவாக்க உதவும்.', controls: [
+          { type: 'select', label: 'Mode', items: ['New Selection', 'Add', 'Subtract', 'Intersect'], post: 'post-mask' },
+          { type: 'select', label: 'Feather', items: ['0 px', '5 px', '15 px', '30 px'], post: 'post-mask' },
+          { type: 'check', label: 'Anti-alias', checked: true, post: 'post-mask' },
+          { type: 'select', label: 'Style', items: ['Normal', 'Fixed Ratio', 'Fixed Size'], post: 'post-mask' }
+        ], subs: [
+          { label: 'Rectangular Marquee Tool', icon: 'i-marquee', key: 'M', toolId: 'marquee' },
+          { label: 'Elliptical Marquee Tool', icon: 'i-marquee', key: 'M', toolId: 'marquee' }
+        ] },
+        lasso: { name: 'Lasso Tool', key: 'L', icon: 'i-lasso', ta: 'கையால் சுதந்திரமாக Selection வரைய உதவும்.', controls: [
+          { type: 'select', label: 'Feather', items: ['0 px', '2 px', '10 px'], post: 'post-mask' },
+          { type: 'check', label: 'Anti-alias', checked: true, post: 'post-mask' },
+          { type: 'btn', label: 'Select and Mask...', post: 'post-mask' }
+        ], subs: [
+          { label: 'Lasso Tool', icon: 'i-lasso', key: 'L', toolId: 'lasso' },
+          { label: 'Polygonal Lasso Tool', icon: 'i-lasso', key: 'L', toolId: 'lasso' },
+          { label: 'Magnetic Lasso Tool', icon: 'i-lasso', key: 'L', toolId: 'lasso' }
+        ] },
+        wand: { name: 'Quick Selection', key: 'W', icon: 'i-wand', ta: 'Subject-ஐ வேகமாக தேர்ந்தெடுக்க உதவும்.', controls: [
+          { type: 'select', label: 'Brush', items: ['15 px', '30 px', '60 px'], post: 'post-mask' },
+          { type: 'check', label: 'Auto-Enhance', checked: true, post: 'post-mask' },
+          { type: 'check', label: 'Sample All Layers', checked: true, post: 'post-mask' },
+          { type: 'btn', label: 'Select Subject', post: 'post-mask' }
+        ], subs: [
+          { label: 'Quick Selection Tool', icon: 'i-wand', key: 'W', toolId: 'wand' },
+          { label: 'Magic Wand Tool', icon: 'i-wand', key: 'W', toolId: 'wand' }
+        ] },
+        crop: { name: 'Crop Tool', key: 'C', icon: 'i-crop', ta: 'புகைப்படத்தின் அளவை வெட்டி சீரமைக்க உதவும்.', controls: [
+          { type: 'select', label: 'Ratio', items: ['Ratio', 'Original Ratio', '1:1 Square', '16:9', '4:5'], post: 'post-color' },
+          { type: 'select', label: 'View', items: ['Rule of Thirds', 'Grid', 'Diagonal'], post: 'post-color' },
+          { type: 'check', label: 'Delete Cropped Pixels', checked: false, post: 'post-color' }
+        ], subs: [
+          { label: 'Crop Tool', icon: 'i-crop', key: 'C', toolId: 'crop' },
+          { label: 'Perspective Crop Tool', icon: 'i-crop', key: 'C', toolId: 'crop' }
+        ] },
+        eyedrop: { name: 'Eyedropper Tool', key: 'I', icon: 'i-eyedrop', ta: 'படத்தில் உள்ள எந்த நிறத்தையும் எடுக்க உதவும்.', controls: [
+          { type: 'select', label: 'Sample Size', items: ['Point Sample', '3x3 Average', '5x5 Average', '11x11'], post: 'post-color' },
+          { type: 'select', label: 'Sample', items: ['All Layers', 'Current Layer'], post: 'post-color' }
+        ], subs: [
+          { label: 'Eyedropper Tool', icon: 'i-eyedrop', key: 'I', toolId: 'eyedrop' },
+          { label: 'Color Sampler Tool', icon: 'i-eyedrop', key: 'I', toolId: 'eyedrop' }
+        ] },
+        heal: { name: 'Spot Healing Brush', key: 'J', icon: 'i-heal', ta: 'முகப்பரு மற்றும் கறைகளை நீக்க உதவும்.', controls: [
+          { type: 'select', label: 'Size', items: ['15 px', '24 px', '45 px'], post: 'post-skin' },
+          { type: 'select', label: 'Type', items: ['Content-Aware', 'Create Texture', 'Proximity Match'], post: 'post-skin' },
+          { type: 'check', label: 'Sample All Layers', checked: false, post: 'post-skin' }
+        ], subs: [
+          { label: 'Spot Healing Brush Tool', icon: 'i-heal', key: 'J', toolId: 'heal' },
+          { label: 'Patch Tool', icon: 'i-patch', key: 'J', toolId: 'patch' }
+        ] },
+        patch: { name: 'Patch Tool', key: 'J', icon: 'i-patch', ta: 'தேர்ந்தெடுத்த கறை அல்லது பொருளை சுற்றியுள்ள பகுதியில் இழுத்து சரிசெய்ய உதவும்.', controls: [
+          { type: 'select', label: 'Patch', items: ['Normal', 'Content-Aware'], post: 'post-skin' },
+          { type: 'select', label: 'Mode', items: ['Source', 'Destination'], post: 'post-skin' },
+          { type: 'check', label: 'Transparent', checked: false, post: 'post-skin' }
+        ], subs: [
+          { label: 'Patch Tool', icon: 'i-patch', key: 'J', toolId: 'patch' },
+          { label: 'Spot Healing Brush Tool', icon: 'i-heal', key: 'J', toolId: 'heal' }
+        ] },
+        brush: { name: 'Brush Tool', key: 'B', icon: 'i-brush', ta: 'வரைய, Glow மற்றும் Layer Mask செய்ய உதவும்.', controls: [
+          { type: 'select', label: 'Mode', items: ['Normal', 'Dissolve', 'Multiply', 'Screen', 'Overlay'], post: 'post-color' },
+          { type: 'select', label: 'Opacity', items: ['100%', '75%', '50%', '25%'], post: 'post-mask' },
+          { type: 'select', label: 'Flow', items: ['100%', '60%', '30%'], post: 'post-skin' },
+          { type: 'check', label: 'Airbrush', checked: false, post: 'post-color' }
+        ], subs: [
+          { label: 'Brush Tool', icon: 'i-brush', key: 'B', toolId: 'brush' },
+          { label: 'Pencil Tool', icon: 'i-brush', key: 'B', toolId: 'brush' }
+        ] },
+        clone: { name: 'Clone Stamp Tool', key: 'S', icon: 'i-clone', ta: 'Alt கிளிக் செய்து ஒரு பகுதியை நகலெடுக்க உதவும்.', controls: [
+          { type: 'select', label: 'Mode', items: ['Normal', 'Darken', 'Lighten'], post: 'post-skin' },
+          { type: 'select', label: 'Opacity', items: ['100%', '80%', '50%'], post: 'post-skin' },
+          { type: 'check', label: 'Aligned', checked: true, post: 'post-skin' }
+        ], subs: [
+          { label: 'Clone Stamp Tool', icon: 'i-clone', key: 'S', toolId: 'clone' },
+          { label: 'Pattern Stamp Tool', icon: 'i-clone', key: 'S', toolId: 'clone' }
+        ] },
+        history: { name: 'History Brush', key: 'Y', icon: 'i-history', ta: 'பழைய நிலைக்கு பிரஷ் மூலம் திரும்ப உதவும்.', controls: [
+          { type: 'select', label: 'Mode', items: ['Normal', 'Soft Light'], post: 'post-skin' },
+          { type: 'select', label: 'Opacity', items: ['100%', '50%'], post: 'post-skin' }
+        ], subs: [{ label: 'History Brush Tool', icon: 'i-history', key: 'Y', toolId: 'history' }] },
+        eraser: { name: 'Eraser Tool', key: 'E', icon: 'i-eraser', ta: 'தேவையற்ற Pixels-களை அழிக்க உதவும்.', controls: [
+          { type: 'select', label: 'Mode', items: ['Brush', 'Pencil', 'Block'], post: 'post-mask' },
+          { type: 'select', label: 'Opacity', items: ['100%', '65%', '30%'], post: 'post-mask' }
+        ], subs: [
+          { label: 'Eraser Tool', icon: 'i-eraser', key: 'E', toolId: 'eraser' },
+          { label: 'Background Eraser Tool', icon: 'i-eraser', key: 'E', toolId: 'eraser' }
+        ] },
+        gradient: { name: 'Gradient Tool', key: 'G', icon: 'i-gradient', ta: 'பல வண்ணங்களை மென்மையாக கலக்க உதவும்.', controls: [
+          { type: 'select', label: 'Type', items: ['Linear', 'Radial', 'Angle', 'Reflected', 'Diamond'], post: 'post-color' },
+          { type: 'select', label: 'Opacity', items: ['100%', '75%', '50%'], post: 'post-color' },
+          { type: 'check', label: 'Reverse', checked: false, post: 'post-color' }
+        ], subs: [
+          { label: 'Gradient Tool', icon: 'i-gradient', key: 'G', toolId: 'gradient' },
+          { label: 'Paint Bucket Tool', icon: 'i-gradient', key: 'G', toolId: 'gradient' }
+        ] },
+        blur: { name: 'Blur Tool', key: '—', icon: 'i-blur', ta: 'படத்தின் குறிப்பிட்ட பகுதியை மங்கலாக்க உதவும்.', controls: [
+          { type: 'select', label: 'Mode', items: ['Normal', 'Darken', 'Lighten'], post: 'post-skin' },
+          { type: 'select', label: 'Strength', items: ['50%', '25%', '80%'], post: 'post-skin' },
+          { type: 'check', label: 'Sample All Layers', checked: false, post: 'post-skin' }
+        ], subs: [
+          { label: 'Blur Tool', icon: 'i-blur', key: '—', toolId: 'blur' },
+          { label: 'Sharpen Tool', icon: 'i-blur', key: '—', toolId: 'blur' },
+          { label: 'Smudge Tool', icon: 'i-blur', key: '—', toolId: 'blur' }
+        ] },
+        dodge: { name: 'Dodge Tool', key: 'O', icon: 'i-dodge', ta: 'படத்தின் ஒளியை அதிகரிக்க உதவும்.', controls: [
+          { type: 'select', label: 'Range', items: ['Shadows', 'Midtones', 'Highlights'], post: 'post-color' },
+          { type: 'select', label: 'Exposure', items: ['15%', '25%', '50%'], post: 'post-color' }
+        ], subs: [
+          { label: 'Dodge Tool', icon: 'i-dodge', key: 'O', toolId: 'dodge' },
+          { label: 'Burn Tool', icon: 'i-dodge', key: 'O', toolId: 'dodge' }
+        ] },
+        pen: { name: 'Pen Tool', key: 'P', icon: 'i-pen', ta: 'துல்லியமான Cutout மற்றும் Vector Path வரைய உதவும்.', controls: [
+          { type: 'select', label: 'Tool Mode', items: ['Path', 'Shape', 'Pixels'], post: 'post-mask' },
+          { type: 'check', label: 'Auto Add/Delete', checked: true, post: 'post-mask' },
+          { type: 'btn', label: 'Make Selection', post: 'post-mask' }
+        ], subs: [
+          { label: 'Pen Tool', icon: 'i-pen', key: 'P', toolId: 'pen' },
+          { label: 'Freeform Pen Tool', icon: 'i-pen', key: 'P', toolId: 'pen' }
+        ] },
+        type: { name: 'Horizontal Type', key: 'T', icon: 'i-type', ta: 'தமிழ் மற்றும் ஆங்கில எழுத்துக்களை சேர்க்க உதவும்.', controls: [
+          { type: 'select', label: 'Font', items: ['Segoe UI', 'Noto Sans Tamil', 'Arial', 'Impact'], post: 'post-color' },
+          { type: 'select', label: 'Size', items: ['18 pt', '28 pt', '48 pt', '72 pt'], post: 'post-color' },
+          { type: 'select', label: 'Align', items: ['Left', 'Center', 'Right'], post: 'post-color' },
+          { type: 'select', label: 'Anti-alias', items: ['Sharp', 'Crisp', 'Strong', 'Smooth'], post: 'post-color' }
+        ], subs: [
+          { label: 'Horizontal Type Tool', icon: 'i-type', key: 'T', toolId: 'type' },
+          { label: 'Vertical Type Tool', icon: 'i-type', key: 'T', toolId: 'type' }
+        ] },
+        path: { name: 'Path Selection', key: 'A', icon: 'i-path', ta: 'Pen Tool Path மற்றும் Anchor points நகர்த்த உதவும்.', controls: [
+          { type: 'select', label: 'Select', items: ['Active Layers', 'All Layers'], post: 'post-mask' },
+          { type: 'check', label: 'Show Path', checked: true, post: 'post-mask' }
+        ], subs: [
+          { label: 'Path Selection Tool', icon: 'i-path', key: 'A', toolId: 'path' },
+          { label: 'Direct Selection Tool', icon: 'i-path', key: 'A', toolId: 'path' }
+        ] },
+        rect: { name: 'Rectangle Tool', key: 'U', icon: 'i-rect', ta: 'Vector வடிவங்கள் வரைய உதவும்.', controls: [
+          { type: 'select', label: 'Fill', items: ['#1473E6', '#31A8FF', '#FFFFFF', 'No Fill'], post: 'post-color' },
+          { type: 'select', label: 'Stroke', items: ['None', '1 px', '3 px', '5 px'], post: 'post-color' },
+          { type: 'select', label: 'Radius', items: ['0 px', '4 px', '12 px', '24 px'], post: 'post-color' }
+        ], subs: [
+          { label: 'Rectangle Tool', icon: 'i-rect', key: 'U', toolId: 'rect' },
+          { label: 'Ellipse Tool', icon: 'i-rect', key: 'U', toolId: 'rect' }
+        ] },
+        hand: { name: 'Hand Tool', key: 'H', icon: 'i-hand', ta: 'Zoom செய்த Canvas-ஐ நகர்த்தி பார்க்க உதவும்.', controls: [
+          { type: 'btn', label: 'Scroll All Windows', post: 'post-color' },
+          { type: 'btn', label: 'Fit Screen', post: 'post-color' }
+        ], subs: [
+          { label: 'Hand Tool', icon: 'i-hand', key: 'H', toolId: 'hand' },
+          { label: 'Rotate View Tool', icon: 'i-hand', key: 'H', toolId: 'hand' }
+        ] },
+        zoom: { name: 'Zoom Tool', key: 'Z', icon: 'i-zoom', ta: 'படத்தை பெரிதாக்க / சிறிதாக்க உதவும்.', controls: [
+          { type: 'check', label: 'Scrubby Zoom', checked: true, post: 'post-color' },
+          { type: 'check', label: 'Resize Windows to Fit', checked: false, post: 'post-color' },
+          { type: 'btn', label: '100%', post: 'post-color' },
+          { type: 'btn', label: 'Fit Screen', post: 'post-color' }
+        ], subs: [
+          { label: 'Zoom In', icon: 'i-zoom', key: 'Z', toolId: 'zoom' },
+          { label: 'Zoom Out', icon: 'i-zoom', key: 'Z', toolId: 'zoom' }
+        ] },
+        artboard: { name: 'Artboard Tool', key: 'V', icon: 'artboard-tool', ta: 'ஒரே PSD-ல் பல டிசைன் திரைகளை உருவாக்க உதவும்.', controls: [
+          { type: 'select', label: 'Size', items: ['Custom', '1080x1080', '1920x1080', 'A4'], post: 'post-color' },
+          { type: 'btn', label: '+ Add Artboard', post: 'post-color' }
+        ], subs: [
+          { label: 'Artboard Tool', icon: 'artboard-tool', key: 'V', toolId: 'artboard' },
+          { label: 'Move Tool', icon: 'i-move', key: 'V', toolId: 'move' }
+        ] }
+      },
+      posts: [
+        { id: 'post-color', title: 'Cinematic Teal & Orange Color Grading in Tamil', tabTitle: 'Color-Grading.psd', cat: 'Color Grading', resource: 'PSD Files', level: 'Intermediate', date: 'Dec 22, 2026', readTime: '6 min read', ytId: 'dQw4w9WgXcQ', hasSlider: true, bg: 'linear-gradient(135deg,#0b2c3d,#145e6b,#d96b27)', keywords: 'color grading curves levels teal orange ctrl+m ctrl+l psd', sections: [
+          { id: 'cg-1', h: 'Step 1: Duplicate Layer (Ctrl + J)', p: 'Press <kbd>Ctrl</kbd> + <kbd>J</kbd> to duplicate your photo layer.' },
+          { id: 'cg-2', h: 'Step 2: Apply Curves & Levels', p: 'Add Curves (<kbd>Ctrl</kbd> + <kbd>M</kbd>) and Levels (<kbd>Ctrl</kbd> + <kbd>L</kbd>).' }
+        ] },
+        { id: 'post-skin', title: 'Pro Skin Retouching with Frequency Separation', tabTitle: 'Skin-Retouch.psd', cat: 'Retouching', resource: 'Brushes', level: 'Expert', date: 'Dec 18, 2026', readTime: '8 min read', ytId: 'ysz5S6PUM-U', hasSlider: false, bg: 'linear-gradient(135deg,#3e2723,#6d4c41)', keywords: 'skin retouch frequency separation brushes', sections: [
+          { id: 'sk-1', h: 'Step 1: Split Texture & Color', p: 'Duplicate portrait layer twice with <kbd>Ctrl</kbd> + <kbd>J</kbd>.' }
+        ] },
+        { id: 'post-mask', title: 'Master Layer Masking & Hair Cutouts Quickly', tabTitle: 'Layer-Masking.psd', cat: 'Masking', resource: 'Tips & Tricks', level: 'Beginner', date: 'Dec 14, 2026', readTime: '5 min read', ytId: 'jNQXAC9IVRw', hasSlider: false, bg: 'linear-gradient(135deg,#1a237e,#1473E6)', keywords: 'layer mask brush cutout tips', sections: [
+          { id: 'mk-1', h: 'Why Masks Beat Eraser', p: 'Paint Black to hide and White to reveal on a Layer Mask.' }
+        ] },
+        { id: 'post-fonts', title: 'Best Tamil Stylish Fonts Pack for Poster Design', tabTitle: 'Tamil-Fonts.psd', cat: 'Typography', resource: 'Fonts', level: 'Beginner', date: 'Dec 10, 2026', readTime: '4 min read', ytId: 'jNQXAC9IVRw', hasSlider: false, bg: 'linear-gradient(135deg,#4a148c,#7b1fa2)', keywords: 'tamil fonts typography poster download', sections: [
+          { id: 'ft-1', h: 'Installing Fonts in Windows', p: 'Extract the ZIP, select all .TTF/.OTF files, right-click and choose Install.' }
+        ] },
+        { id: 'post-plugins', title: 'Top Free Photoshop Plug-ins for Fast Editing', tabTitle: 'PS-Plugins.psd', cat: 'Plug-ins', resource: 'Plug-ins', level: 'Expert', date: 'Dec 06, 2026', readTime: '7 min read', ytId: 'dQw4w9WgXcQ', hasSlider: false, bg: 'linear-gradient(135deg,#004d40,#00897b)', keywords: 'plugins extensions retouch panel', sections: [
+          { id: 'pl-1', h: 'How to Install Plug-ins', p: 'Copy the plugin folder to Adobe Photoshop CC 2019/Plug-ins and restart.' }
+        ] },
+        { id: 'post-shortcuts', title: '50+ Essential Photoshop Shortcuts Cheat Sheet', tabTitle: 'Shortcuts.psd', cat: 'Shortcuts', resource: 'Shortcuts', level: 'Intermediate', date: 'Dec 02, 2026', readTime: '5 min read', ytId: 'ysz5S6PUM-U', hasSlider: false, bg: 'linear-gradient(135deg,#1e3c72,#2a5298)', keywords: 'shortcuts cheat sheet pdf ctrl+j ctrl+t', sections: [
+          { id: 'sc-1', h: 'Must-Know Shortcuts', p: 'Use <kbd>V</kbd> Move, <kbd>B</kbd> Brush, <kbd>Ctrl</kbd>+<kbd>T</kbd> Free Transform, <kbd>Ctrl</kbd>+<kbd>J</kbd> Duplicate.' }
+        ] }
+      ],
+      dailyTips: [
+        { tip: 'Ctrl + J creates an instant duplicate layer without touching your original background.', post: 'post-color' },
+        { tip: 'On a Layer Mask, Black hides and White reveals — non-destructive hair cutouts!', post: 'post-mask' },
+        { tip: 'Hold Alt + Drag with Clone Stamp (S) to sample clean skin texture.', post: 'post-skin' }
+      ],
+      quiz: {
+        q: 'Which shortcut duplicates the selected layer in Photoshop?',
+        options: ['Ctrl + D', 'Ctrl + J', 'Ctrl + M'],
+        correct: 1,
+        explain: 'Ctrl + J = Layer Via Copy!'
+      }
+    };
+
+    let openTabs = [{ id: 'home', type: 'home', title: 'Welcome.psd @ 100%' }];
+    let activeTabId = 'home';
+    let currentToolId = 'move';
+    let fgColor = '#000000', bgColor = '#FFFFFF';
+    let isLoggedIn = false;
+    let bookmarks = [], postStats = {}, commentsStore = {};
+    let fontSize = 15, aiLang = 'en-IN', toastTimer;
+    let dailyTipIdx = 0, quizAnswered = null;
+    let filterResource = 'All';
+    let filterLevel = 'All';
+    const RESOURCE_OPTIONS = ['PSD Files', 'Brushes', 'Fonts', 'Plug-ins', 'Shortcuts', 'Tips & Tricks'];
+    const LEVEL_OPTIONS = ['Beginner', 'Intermediate', 'Expert'];
+    function setHomeFilter(kind, val) {
+      if (kind === 'resource') filterResource = val;
+      if (kind === 'level') filterLevel = val;
+      renderActiveContent();
+      const sc = document.getElementById('canvasScroll');
+      const grid = document.querySelector('.post-grid');
+      if (sc && grid && sc.scrollTop > grid.offsetTop - 60) {
+        sc.scrollTo({ top: Math.max(0, grid.offsetTop - 56), behavior: 'smooth' });
+      }
+    }
+    function resetHomeFilters() {
+      filterResource = 'All';
+      filterLevel = 'All';
+      renderActiveContent();
+    }
+
+    function showToast(msg) { const el = document.getElementById('psToast'); el.textContent = msg; el.classList.add('show'); clearTimeout(toastTimer); toastTimer = setTimeout(() => el.classList.remove('show'), 2200); }
+    function slugify(s) { return String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, ''); }
+
+    function pickSwatch(which) {
+      const inp = document.createElement('input');
+      inp.type = 'color';
+      inp.value = which === 'fg' ? fgColor : bgColor;
+      inp.addEventListener('input', () => {
+        if (which === 'fg') { fgColor = inp.value.toUpperCase(); document.getElementById('swFg').style.background = fgColor; }
+        else { bgColor = inp.value.toUpperCase(); document.getElementById('swBg').style.background = bgColor; }
+      });
+      inp.addEventListener('change', () => showToast((which === 'fg' ? 'FG: ' : 'BG: ') + (which === 'fg' ? fgColor : bgColor)));
+      inp.click();
+    }
+
+    function resetColors() { fgColor = '#000000'; bgColor = '#FFFFFF'; document.getElementById('swFg').style.background = fgColor; document.getElementById('swBg').style.background = bgColor; showToast('Default Colors (D)'); }
+    function swapColors() { [fgColor, bgColor] = [bgColor, fgColor]; document.getElementById('swFg').style.background = fgColor; document.getElementById('swBg').style.background = bgColor; showToast('Swapped Colors (X)'); }
+    let isQuickMaskOn = false;
+    let screenModeIdx = 0; // 0: Standard, 1: Full Screen with Menu Bar, 2: Full Screen
+    const SCREEN_MODES = ['Standard Screen Mode', 'Full Screen Mode with Menu Bar', 'Full Screen Mode'];
+    function toggleQuickMask() {
+      isQuickMaskOn = !isQuickMaskOn;
+      document.getElementById('psApp').classList.toggle('quick-mask-on', isQuickMaskOn);
+      const btn = document.getElementById('quickMaskBtn');
+      if (btn) btn.classList.toggle('active', isQuickMaskOn);
+      showToast(isQuickMaskOn ? 'Quick Mask Mode ON (Q)' : 'Standard Mode (Q)');
+    }
+    function setScreenMode(idx) {
+      screenModeIdx = idx;
+      const app = document.getElementById('psApp');
+      const btn = document.getElementById('screenModeBtn');
+      app.classList.toggle('screen-mode-full', screenModeIdx === 1);
+      app.classList.toggle('reading-mode', screenModeIdx === 2);
+      if (btn) btn.classList.toggle('active', screenModeIdx !== 0);
+      showToast(SCREEN_MODES[screenModeIdx] + ' (F)');
+    }
+    function cycleScreenMode() {
+      setScreenMode((screenModeIdx + 1) % SCREEN_MODES.length);
+    }
+    function openScreenModeFlyout(e) {
+      e.preventDefault();
+      e.stopPropagation();
+      tooltip.classList.remove('show');
+      const r = e.currentTarget.getBoundingClientRect();
+      flyout.innerHTML = SCREEN_MODES.map((label, idx) => `
+        <button class="subtool-item" onclick="setScreenMode(${idx});flyout.classList.remove('open');">
+          <span class="subtool-left">
+            <span class="subtool-ico"><svg class="ico-15"><use href="#i-screenmode"></use></svg></span>
+            <span>${idx === screenModeIdx ? '✓ ' : ''}${label}</span>
+          </span>
+          <span class="sub-key">F</span>
+        </button>`).join('');
+      flyout.style.left = (r.right + 6) + 'px';
+      flyout.style.top = Math.max(40, Math.min(innerHeight - 130, r.top)) + 'px';
+      flyout.classList.add('open');
+    }
+    function showModeTooltip(e, type) {
+      if (innerWidth <= 980) return;
+      const cn = isToolComingNext(type);
+      const isQM = type === 'quickmask';
+      const isCol = type === 'colors';
+      document.getElementById('ttTitle').textContent = isCol ? 'Default Colors (FG / BG)' : (isQM ? 'Edit in Quick Mask Mode' : 'Change Screen Mode');
+      document.getElementById('ttKey').textContent = isCol ? 'D / X' : (isQM ? 'Q' : 'F');
+      document.getElementById('ttDesc').textContent = cn
+        ? 'Coming Next — விரைவில் சேர்க்கப்படும்.'
+        : (isQM ? 'Selection-ஐ சிவப்பு Mask-ஆக மாற்றி Brush மூலம் எளிதாக திருத்த உதவும்.' : 'Standard / Full Screen / Menu Bar இல்லாத முழு திரைக்கு மாற்ற உதவும்.');
+      tooltip.classList.toggle('coming-next-tt', cn);
+      const r = e.currentTarget.getBoundingClientRect();
+      tooltip.style.left = Math.min(innerWidth - 265, r.right + 10) + 'px';
+      tooltip.style.top = Math.max(40, Math.min(innerHeight - 95, r.top)) + 'px';
+      tooltip.classList.add('show');
+    }
+    function toggleToolbarCols() { const tb = document.getElementById('psToolbar'); const isSingle = tb.classList.toggle('single-col'); document.getElementById('colToggleBtn').innerHTML = isSingle ? '&raquo;' : '&laquo;'; }
+
+    const tooltip = document.getElementById('psTooltip');
+    const flyout = document.getElementById('subtoolFlyout');
+
+    // v31: Per-tool Coming Next registry (remove 1 by 1 in future updates)
+    const COMING_NEXT_TOOLS = new Set([
+      'lasso', 'wand', 'crop', 'eyedrop', 'heal', 'patch', 'brush', 'clone',
+      'history', 'eraser', 'gradient', 'blur', 'dodge', 'pen', 'type',
+      'path', 'rect', 'hand', 'zoom', 'artboard',
+      'colors', 'quickmask', 'screenmode'
+    ]);
+    function isToolComingNext(id) { return COMING_NEXT_TOOLS.has(id); }
+    function setToolComingNext(id, enabled) {
+      if (enabled) COMING_NEXT_TOOLS.add(id);
+      else COMING_NEXT_TOOLS.delete(id);
+      renderToolbar();
+      syncComingNextChrome();
+    }
+    function bindBlockedEvents(el) {
+      if (!el) return;
+      const block = e => { e.preventDefault(); e.stopPropagation(); };
+      el.onclick = block;
+      el.oncontextmenu = block;
+    }
+    function syncComingNextChrome() {
+      const colBox = document.getElementById('toolbarColorsBox');
+      if (colBox) {
+        const cn = isToolComingNext('colors');
+        colBox.classList.toggle('coming-next-tool', cn);
+        colBox.querySelectorAll('.swatch-box-wrap').forEach(el => el.classList.toggle('coming-next-icon-blur', cn));
+        colBox.querySelectorAll('[data-color-action]').forEach(el => {
+          const kind = el.dataset.colorAction;
+          if (cn) {
+            bindBlockedEvents(el);
+          } else {
+            el.oncontextmenu = null;
+            el.onclick = e => handleColorAction(e, kind);
+          }
+        });
+      }
+      const qm = document.getElementById('quickMaskBtn');
+      if (qm) {
+        const cn = isToolComingNext('quickmask');
+        qm.classList.toggle('coming-next-tool', cn);
+        qm.classList.toggle('coming-next-icon-blur', cn);
+        if (cn) {
+          bindBlockedEvents(qm);
+        } else {
+          qm.oncontextmenu = null;
+          qm.onclick = e => handleModeClick(e, 'quickmask');
+        }
+      }
+      const sm = document.getElementById('screenModeBtn');
+      if (sm) {
+        const cn = isToolComingNext('screenmode');
+        sm.classList.toggle('coming-next-tool', cn);
+        sm.classList.toggle('coming-next-icon-blur', cn);
+        if (cn) {
+          bindBlockedEvents(sm);
+        } else {
+          sm.onclick = e => handleModeClick(e, 'screenmode');
+          sm.oncontextmenu = e => handleModeContext(e, 'screenmode');
+        }
+      }
+    }
+    function hideToolTooltip() {
+      tooltip.classList.remove('show', 'coming-next-tt');
+    }
+    function showComingNextToolCard(name, key) {
+      showToast(`${name} (${key}) — Coming Next`);
+    }
+    function handleColorAction(e, kind) {
+      e.stopPropagation();
+      if (isToolComingNext('colors')) {
+        showComingNextToolCard('Default / Foreground & Background Colors', 'D / X');
+        return;
+      }
+      if (kind === 'reset') resetColors();
+      else if (kind === 'swap') swapColors();
+      else pickSwatch(kind);
+    }
+    function handleModeClick(e, mode) {
+      e.stopPropagation();
+      if (isToolComingNext(mode)) {
+        const label = mode === 'quickmask' ? 'Quick Mask Mode' : 'Screen Mode';
+        const key = mode === 'quickmask' ? 'Q' : 'F';
+        showComingNextToolCard(label, key);
+        return;
+      }
+      if (mode === 'quickmask') toggleQuickMask();
+      else cycleScreenMode();
+    }
+    function handleModeContext(e, mode) {
+      if (isToolComingNext(mode)) {
+        e.preventDefault();
+        e.stopPropagation();
+        showComingNextToolCard('Screen Mode', 'F');
+        return;
+      }
+      openScreenModeFlyout(e);
+    }
+    function renderToolbar() {
+      document.getElementById('toolbarGrid').innerHTML = Object.entries(DB.tools).filter(([id]) => id !== 'artboard').map(([id, t]) => {
+        const cn = isToolComingNext(id);
+        const clickAttr = cn ? '' : `onclick="hideToolTooltip();selectTool('${id}')"`;
+        const ctxAttr = cn ? '' : `oncontextmenu="hideToolTooltip();openSubFlyout(event,'${id}')"`;
+        return `
+        <div class="tool-slot">
+          <button type="button" data-tool-id="${id}" class="ps-tool-btn ${id===currentToolId?'active':''} ${t.subs.length>1?'has-sub':''} ${cn?'coming-next-tool coming-next-icon-blur':''}" onpointerdown="hideToolTooltip()" ${clickAttr} ${ctxAttr} onmouseenter="if(!flyout.classList.contains('open'))showPsTooltip(event,'${id}')" onmouseleave="hideToolTooltip()">
+            <svg style="width:22px;height:22px;"><use href="#${t.icon}"></use></svg>
+          </button>
+        </div>`;
+      }).join('');
+      document.querySelectorAll('#toolbarGrid .ps-tool-btn.coming-next-tool').forEach(bindBlockedEvents);
+      syncComingNextChrome();
+    }
+    function showPsTooltip(e, id) {
+      const t = DB.tools[id]; if (!t || innerWidth <= 980) return;
+      const cn = isToolComingNext(id);
+      document.getElementById('ttTitle').textContent = t.name;
+      document.getElementById('ttKey').textContent = t.key;
+      document.getElementById('ttDesc').textContent = cn ? 'Coming Next — இந்த tool விரைவில் சேர்க்கப்படும்.' : t.ta;
+      tooltip.classList.toggle('coming-next-tt', cn);
+      const r = e.currentTarget.getBoundingClientRect();
+      tooltip.style.left = Math.min(innerWidth - 265, r.right + 10) + 'px';
+      tooltip.style.top = Math.max(40, Math.min(innerHeight - 95, r.top)) + 'px';
+      tooltip.classList.add('show');
+    }
+    function resolveSubToolIcon(label, fallbackIcon) {
+      const low = String(label).toLowerCase();
+      if (low.includes('elliptical')) return 'i-marquee';
+      if (low.includes('marquee')) return 'i-marquee';
+      if (low.includes('lasso')) return 'i-lasso';
+      if (low.includes('magic wand') || low.includes('quick selection')) return 'i-wand';
+      if (low.includes('crop')) return 'i-crop';
+      if (low.includes('color sampler') || low.includes('eyedropper')) return 'i-eyedrop';
+      if (low.includes('patch')) return 'i-patch';
+      if (low.includes('healing')) return 'i-heal';
+      if (low.includes('pencil') || low.includes('brush')) return 'i-brush';
+      if (low.includes('clone') || low.includes('pattern stamp')) return 'i-clone';
+      if (low.includes('history')) return 'i-history';
+      if (low.includes('eraser')) return 'i-eraser';
+      if (low.includes('paint bucket') || low.includes('gradient')) return 'i-gradient';
+      if (low.includes('sharpen') || low.includes('smudge') || low.includes('blur')) return 'i-blur';
+      if (low.includes('burn') || low.includes('dodge')) return 'i-dodge';
+      if (low.includes('pen')) return 'i-pen';
+      if (low.includes('type')) return 'i-type';
+      if (low.includes('direct selection') || low.includes('path selection')) return 'i-path';
+      if (low.includes('ellipse') || low.includes('rectangle')) return 'i-rect';
+      if (low.includes('rotate view') || low.includes('hand')) return 'i-hand';
+      if (low.includes('zoom')) return 'i-zoom';
+      return fallbackIcon || 'i-move';
+    }
+    function openSubFlyout(e, id) {
+      if (e && e.preventDefault) e.preventDefault();
+      if (e && e.stopPropagation) e.stopPropagation();
+      tooltip.classList.remove('show');
+      const t = DB.tools[id];
+      if (!t) return;
+      const targetEl = (e && e.currentTarget) ? e.currentTarget : document.querySelector(`#toolbarGrid [data-tool-id="${id}"]`);
+      const r = targetEl ? targetEl.getBoundingClientRect() : { right: 74, top: 140 };
+      flyout.innerHTML = t.subs.map(s => {
+        const label = typeof s === 'string' ? s : s.label;
+        const iconId = (typeof s === 'object' && s.icon) ? s.icon : resolveSubToolIcon(label, t.icon);
+        const key = (typeof s === 'object' && s.key) ? s.key : t.key;
+        const targetTool = (typeof s === 'object' && s.toolId) ? s.toolId : id;
+        const safeLabel = String(label).replace(/'/g, "\'");
+        return `<button class="subtool-item" onclick="selectTool('${targetTool}');flyout.classList.remove('open');showToast('${safeLabel}');"><span class="subtool-left"><span class="subtool-ico"><svg class="ico-15"><use href="#${iconId}"></use></svg></span><span>${label}</span></span><span class="sub-key">${key}</span></button>`;
+      }).join('');
+      const leftPos = Math.min(innerWidth - 220, Math.max(8, r.right + 6));
+      const topPos = Math.max(44, Math.min(innerHeight - 190, r.top));
+      flyout.style.left = leftPos + 'px';
+      flyout.style.top = topPos + 'px';
+      flyout.classList.add('open');
+    }
+
+    function renderOptionsBar(id) {
+      const t = DB.tools[id];
+      const ctrls = (t.controls || []).map(c => {
+        if (c.type === 'select') {
+          return `<span class="opt-label">${c.label}:</span><select class="opt-select" onchange="onOptionDirectOpen('${t.name}','${c.label}: ' + this.value,'${c.post || 'post-color'}')">${c.items.map(it => `<option value="${it}">${it}</option>`).join('')}</select>`;
+        }
+        if (c.type === 'check') {
+          return `<label class="opt-check"><input type="checkbox" ${c.checked ? 'checked' : ''} onchange="onOptionDirectOpen('${t.name}','${c.label} ' + (this.checked ? 'On' : 'Off'),'${c.post || 'post-mask'}')" /><span>${c.label}</span></label>`;
+        }
+        return `<button type="button" class="opt-action-btn" onclick="onOptionDirectOpen('${t.name}','${c.label}','${c.post || 'post-color'}')">${c.label}</button>`;
+      }).join('');
+      document.getElementById('optionsBar').innerHTML = `
+        <div class="opt-group">
+          <span class="opt-tool-icon" title="${t.name} (${t.key})"><svg class="ico-15"><use href="#${t.icon}"></use></svg></span>
+          <span class="opt-sep"></span>
+          ${ctrls}
+        </div>
+        <div class="opt-group">
+          <button class="util-btn" onclick="openTab('home')">Welcome.psd</button>
+          <button class="util-btn" onclick="openTab('post-color')">Color Grading</button>
+        </div>`;
+    }
+    function onOptionDirectOpen(toolName, optLabel, postId) {
+      showToast(`${toolName}: ${optLabel}`);
+      openTab(postId);
+    }
+
+    function selectTool(id) {
+      currentToolId = id; renderToolbar(); renderOptionsBar(id);
+      const t = DB.tools[id], tabId = 'tool-' + id;
+      if (!openTabs.find(x => x.id === tabId)) openTabs.push({ id: tabId, type: 'tool', ref: id, title: `${t.name}.psd` });
+      activeTabId = tabId; renderTabs(); renderActiveContent(); closeMobDrawers(); closeAI();
+    }
+    function openMenuTutorialTab(topMenu, item) {
+      const url = item.url || POST_LINKS[item.t] || `https://www.pstutstamil.com/search/label/${encodeURIComponent(topMenu)}?q=${encodeURIComponent(item.t)}`;
+      if (OPEN_DIRECTLY) { location.href = url; return; }
+      const tabId = 'menu-' + slugify(topMenu + '-' + item.t);
+      if (!openTabs.find(t => t.id === tabId)) openTabs.push({ id: tabId, type: 'menu', title: `${topMenu}: ${item.t}`, meta: { topMenu, item, url } });
+      activeTabId = tabId; renderTabs(); renderActiveContent(); document.getElementById('canvasScroll').scrollTop = 0; closeMobDrawers(); closeAI();
+    }
+    function openTab(id) {
+      if (id === 'home') activeTabId = 'home';
+      else if (openTabs.find(t => t.id === id)) activeTabId = id;
+      else { const p = DB.posts.find(x => x.id === id); if (!p) return; openTabs.push({ id: p.id, type: 'post', ref: p.id, title: p.tabTitle }); activeTabId = p.id; }
+      renderTabs(); renderActiveContent(); document.getElementById('canvasScroll').scrollTop = 0; closeMobDrawers(); closeAI();
+    }
+    function closeTab(ev, id) { ev.stopPropagation(); if (id === 'home') return; openTabs = openTabs.filter(t => t.id !== id); if (activeTabId === id) activeTabId = openTabs[openTabs.length - 1].id; renderTabs(); renderActiveContent(); }
+    function renderTabs() {
+      const bar = document.getElementById('tabsBar');
+      bar.innerHTML = openTabs.map(t => `<div class="ps-doc-tab ${t.id===activeTabId?'active':''}" onclick="openTab('${t.id}')"><span>${t.title}</span>${t.id!=='home'?`<span class="tab-close" onclick="closeTab(event,'${t.id}')">&times;</span>`:''}</div>`).join('');
+      const a = openTabs.find(t => t.id === activeTabId);
+      document.getElementById('statusLeft').textContent = `100% • Doc: ${a ? a.title : 'Welcome.psd'} (RGB/8)`;
+      requestAnimationFrame(updateTabsOverflowButton);
+    }
+    function updateTabsOverflowButton() {
+      const bar = document.getElementById('tabsBar');
+      const btn = document.getElementById('tabsOverflowBtn');
+      const hasOverflow = (bar.scrollWidth > bar.clientWidth + 2) || (openTabs.length > 3);
+      btn.classList.toggle('visible', hasOverflow);
+    }
+    function toggleTabsOverflow(e) {
+      e.stopPropagation();
+      const menu = document.getElementById('tabsOverflowMenu');
+      const isOpen = menu.classList.contains('open');
+      closeMenusFrom(0);
+      if (isOpen) { menu.classList.remove('open'); return; }
+      menu.innerHTML = openTabs.map(t => `
+        <button class="tabs-overflow-item ${t.id===activeTabId?'active':''}" onclick="openTab('${t.id}');document.getElementById('tabsOverflowMenu').classList.remove('open');">
+          <span>${t.title}</span>
+          ${t.id!=='home'?`<span class="tab-close" onclick="closeTab(event,'${t.id}');renderTabsOverflowItems();">&times;</span>`:''}
+        </button>`).join('');
+      const r = e.currentTarget.getBoundingClientRect();
+      menu.style.left = Math.max(8, Math.min(r.right - 220, innerWidth - 230)) + 'px';
+      menu.style.top = (r.bottom + 2) + 'px';
+      menu.classList.add('open');
+    }
+    function renderTabsOverflowItems() {
+      const menu = document.getElementById('tabsOverflowMenu');
+      menu.innerHTML = openTabs.map(t => `
+        <button class="tabs-overflow-item ${t.id===activeTabId?'active':''}" onclick="openTab('${t.id}');menu.classList.remove('open');">
+          <span>${t.title}</span>
+          ${t.id!=='home'?`<span class="tab-close" onclick="closeTab(event,'${t.id}');renderTabsOverflowItems();">&times;</span>`:''}
+        </button>`).join('');
+    }
+
+
+
+    const POST_URLS = {
+      'post-color': 'https://www.pstutstamil.com/2026/12/cinematic-teal-orange-color-grading-tamil.html',
+      'post-skin': 'https://www.pstutstamil.com/2026/12/pro-skin-retouching-frequency-separation.html',
+      'post-mask': 'https://www.pstutstamil.com/2026/12/master-layer-masking-hair-cutouts.html',
+      'post-fonts': 'https://www.pstutstamil.com/2026/12/best-tamil-stylish-fonts-pack.html',
+      'post-plugins': 'https://www.pstutstamil.com/2026/12/top-free-photoshop-plugins.html',
+      'post-shortcuts': 'https://www.pstutstamil.com/2026/12/50-essential-photoshop-shortcuts.html'
+    };
+
+    function loadYouTubeIframe(el, ytId, title) {
+      el.outerHTML = `<div class="yt-embed-wrap"><iframe src="https://www.youtube.com/embed/${ytId}?autoplay=1" title="${title}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>`;
+    }
+    function updateSeoMeta(tab) {
+      const ld = document.getElementById('ldJsonSchema');
+      const desc = document.querySelector('meta[name="description"]');
+      const canon = document.querySelector('link[rel="canonical"]');
+      const ogTitle = document.querySelector('meta[property="og:title"]');
+      if (!tab || tab.type === 'home') {
+        document.title = 'PSTUTSTAMIL.COM — Adobe Photoshop CC 2019 Tutorials in Tamil & English';
+        if (desc) desc.content = 'Learn Adobe Photoshop CC 2019 in Tamil and English with interactive workspace tutorials, shortcuts, color grading, skin retouching, layer masking, PSD files, brushes, and fonts.';
+        if (canon) canon.href = 'https://www.pstutstamil.com/';
+        if (ogTitle) ogTitle.content = document.title;
+        if (ld) ld.textContent = JSON.stringify({"@context":"https://schema.org","@type":"WebSite","name":"PSTUTSTAMIL.COM","url":"https://www.pstutstamil.com/"});
+        return;
+      }
+      if (tab.type === 'post') {
+        const p = DB.posts.find(x => x.id === tab.ref);
+        if (!p) return;
+        const postUrl = POST_URLS[p.id] || 'https://www.pstutstamil.com/';
+        document.title = `${p.title} | PSTUTSTAMIL.COM`;
+        if (desc) desc.content = `${p.title} — ${p.cat} tutorial (${p.level}, ${p.readTime}) in Tamil & English.`;
+        if (canon && !canon.dataset.bloggerLocked) canon.href = postUrl;
+        if (ogTitle) ogTitle.content = document.title;
+        if (ld) ld.textContent = JSON.stringify({"@context":"https://schema.org","@type":"TechArticle","headline":p.title,"mainEntityOfPage":postUrl,"articleSection":p.cat,"datePublished":"2026-12-22","author":{"@type":"Organization","name":"PSTUTSTAMIL.COM"}});
+      } else if (tab.type === 'tool') {
+        const t = DB.tools[tab.ref];
+        if (!t) return;
+        document.title = `${t.name} (${t.key}) — Photoshop CC 2019 Tutorial | PSTUTSTAMIL.COM`;
+        if (desc) desc.content = t.ta;
+        if (ogTitle) ogTitle.content = document.title;
+      }
+    }
+
+    function renderActiveContent() {
+      const area = document.getElementById('tabContentArea');
+      const tab = openTabs.find(t => t.id === activeTabId);
+      updateSeoMeta(tab);
+      if (!tab || tab.type === 'home') {
+        const filtered = DB.posts.filter(p => (filterResource === 'All' || p.resource === filterResource) && (filterLevel === 'All' || p.level === filterLevel));
+        const resOpts = ['All', ...RESOURCE_OPTIONS].map(o => `<option value="${o}" ${filterResource===o?'selected':''}>${o === 'All' ? 'All Resources' : o}</option>`).join('');
+        const lvlOpts = ['All', ...LEVEL_OPTIONS].map(o => `<option value="${o}" ${filterLevel===o?'selected':''}>${o === 'All' ? 'All Levels' : o}</option>`).join('');
+        const cardsHtml = filtered.length
+          ? filtered.map(p => `<article class="post-card" onclick="openTab('${p.id}')"><div class="post-card-thumb" style="background:${p.bg};"><span class="vid-badge-ext">VIDEO</span>${p.cat}</div><div class="post-card-body"><div class="post-card-badges"><span class="hf-badge res">${p.resource}</span><span class="hf-badge lvl-${p.level.toLowerCase()}">${p.level}</span></div><h2 class="post-card-title">${p.title}</h2><div class="post-card-meta">${p.date} &bull; ${p.readTime}</div></div></article>`).join('')
+          : `<div class="hf-empty">No matching items for <strong>${filterResource}</strong> / <strong>${filterLevel}</strong>. <button class="hf-reset-btn" style="margin-left:8px;" onclick="resetHomeFilters()">Show All</button></div>`;
+        area.innerHTML = `<div class="ps-artboard"><div class="artboard-hero"><div class="hero-eyebrow">Adobe Photoshop CC 2019 Learning Workspace</div><h1>Learn Photoshop Faster in Tamil &amp; English</h1><p>Full 4-level nested menus from Image 1 + complete Image 2 workspace UI, tools, tabs, AI assistant &amp; comments.</p></div><div class="home-filter-bar"><div class="hf-group"><label class="hf-label" for="resFilterSel">Download Resource:</label><select id="resFilterSel" class="hf-select" onchange="setHomeFilter('resource', this.value)">${resOpts}</select></div><div class="hf-group"><label class="hf-label" for="lvlFilterSel">Levels:</label><select id="lvlFilterSel" class="hf-select" onchange="setHomeFilter('level', this.value)">${lvlOpts}</select></div>${(filterResource!=='All'||filterLevel!=='All')?`<button class="hf-reset-btn" onclick="resetHomeFilters()">Reset</button>`:''}<span class="hf-count">${filtered.length} result${filtered.length===1?'':'s'}</span></div><div class="post-grid">${cardsHtml}</div></div>`;
+        return;
+      }
+      if (tab.type === 'menu') {
+        const { topMenu, item, url } = tab.meta;
+        area.innerHTML = `<article class="ps-artboard"><div class="post-header"><div class="post-cat">Menu Reference &bull; ${topMenu}</div><h1>${topMenu} &rarr; ${item.t}</h1><div class="post-meta-row"><span>Shortcut: ${item.s || 'None'}</span><span>&bull;</span><span>Slug: <code>${slugify(topMenu+'-'+item.t)}</code></span></div></div><div class="post-body"><p>Photoshop CC 2019 Tamil tutorial post for this menu option.</p><a class="btn-primary" href="${url}" target="_blank" rel="noopener noreferrer">Open Post &rarr;</a></div></article>`;
+        return;
+      }
+      if (tab.type === 'tool') {
+        const t = DB.tools[tab.ref];
+        const cn = isToolComingNext(tab.ref);
+        const optSummary = (t.controls || []).map(c => c.label).join(' | ');
+        area.innerHTML = `<article class="ps-artboard"><div class="post-header"><div class="post-cat">${cn ? 'Coming Next &bull; Tool Reference' : 'Tool Reference'}</div><h1>${t.name} <kbd>${t.key}</kbd></h1></div><div class="post-body">${cn ? '<div class="cn-tool-banner">Coming Next — இந்த tool விரைவில் open ஆகும்.</div>' : ''}<div style="display:flex;align-items:center;gap:14px;background:#272727;padding:16px;border-radius:3px;margin-bottom:14px;"><svg class="${cn ? 'ico-40 coming-next-icon-blur' : 'ico-40'}" style="fill:#31A8FF;"><use href="#${t.icon}"></use></svg><div><strong style="color:#fff;">Options:</strong> ${optSummary}</div></div><p style="color:#fff;">${t.ta}</p></div></article>`;
+        return;
+      }
+      const idx = DB.posts.findIndex(p => p.id === tab.ref);
+      const p = DB.posts[idx];
+      const prev = DB.posts[(idx - 1 + DB.posts.length) % DB.posts.length];
+      const next = DB.posts[(idx + 1) % DB.posts.length];
+      const st = postStats[p.id] || { likes: 38, dislikes: 1, rating: 5 };
+      const comments = commentsStore[p.id] || [{ author: 'Surya', date: 'Dec 22, 2026', text: 'Full workspace + nested menus working!' }];
+      const ytHtml = p.ytId ? `<div class="yt-facade" style="background-image:url('https://i.ytimg.com/vi/${p.ytId}/hqdefault.jpg')" role="button" tabindex="0" aria-label="Play video: ${p.title}" onclick="loadYouTubeIframe(this,'${p.ytId}','${p.title.replace(/'/g,"")}')" onkeydown="if(event.key==='Enter')loadYouTubeIframe(this,'${p.ytId}','${p.title.replace(/'/g,"")}')"><div class="yt-facade-overlay"><div class="yt-play-btn">&#9654;</div><span class="yt-facade-label">Click to Play Video</span></div></div>` : '';
+      area.innerHTML = `<article class="ps-artboard"><div class="post-sticky-bar" id="postStickyBar"><span class="psb-title" title="${p.title}">${p.title}</span><div class="psb-actions"><button class="util-btn ${bookmarks.includes(p.id)?'active':''}" onclick="toggleBookmark('${p.id}')"><svg class="ico-13" style="fill:currentColor;"><use href="#i-bookmark"></use></svg>${bookmarks.includes(p.id)?'Saved':'Bookmark'}</button><button class="util-btn" onclick="adjustFont(-1)">A-</button><button class="util-btn" onclick="adjustFont(1)">A+</button></div></div><header class="post-header"><div class="post-cat">${p.cat}</div><h1>${p.title}</h1><div class="post-meta-row"><span>${p.date}</span><span>&bull;</span><span>${p.readTime}</span></div><div class="post-utility-bar"><div class="util-group"><button class="util-btn ${bookmarks.includes(p.id)?'active':''}" onclick="toggleBookmark('${p.id}')"><svg class="ico-13" style="fill:currentColor;"><use href="#i-bookmark"></use></svg>${bookmarks.includes(p.id)?'Saved':'Bookmark'}</button></div><div class="util-group"><button class="util-btn" onclick="adjustFont(-1)">A-</button><button class="util-btn" onclick="adjustFont(1)">A+</button></div></div></header><div class="post-body">${ytHtml}${p.hasSlider?`<div class="ba-container" id="baSlider"><div class="ba-layer ba-before">ORIGINAL RAW</div><div class="ba-layer ba-after" id="baAfter">COLOR GRADED</div><span class="ba-label left">After</span><span class="ba-label right">Before</span><div class="ba-handle" id="baHandle"></div></div>`:''}<div class="post-toc"><div class="post-toc-title">Table of Contents</div><ul>${p.sections.map(s => `<li><a onclick="document.getElementById('${s.id}').scrollIntoView({behavior:'smooth'})">${s.h}</a></li>`).join('')}</ul></div>${p.sections.map(s => `<h2 id="${s.id}">${s.h}</h2><p>${s.p}</p>`).join('')}<div class="post-engage"><div class="util-group"><button class="vote-3d-btn like" onclick="votePost('${p.id}','likes')">&#128077; Like <span class="vote-count">${st.likes}</span></button><button class="vote-3d-btn dislike" onclick="votePost('${p.id}','dislikes')">&#128078; Dislike <span class="vote-count">${st.dislikes}</span></button></div><div>${[1,2,3,4,5].map(n => `<button class="star-btn ${n<=st.rating?'lit':''}" onclick="ratePost('${p.id}',${n})">&#9733;</button>`).join('')}</div></div><div class="post-prev-next"><div class="pn-card" onclick="openTab('${prev.id}')"><div class="pn-label">&larr; Previous</div><div class="pn-title">${prev.title}</div></div><div class="pn-card" style="text-align:right;" onclick="openTab('${next.id}')"><div class="pn-label">Next &rarr;</div><div class="pn-title">${next.title}</div></div></div><div class="comments-box"><h3 style="color:#fff;margin-bottom:10px;">Comments (${comments.length})</h3><div class="comment-form"><input type="text" class="comment-input" id="cName" placeholder="Your Name" /><textarea class="comment-input" id="cText" rows="2" placeholder="Write a comment..."></textarea><div><button class="btn-primary" onclick="addComment('${p.id}')">Post Comment</button></div></div>${comments.map(c => `<div class="comment-item"><span class="comment-author">${c.author}</span><span class="comment-date">${c.date}</span><div class="comment-text">${c.text}</div></div>`).join('')}</div></div></article>`;
+      if (p.hasSlider) initBeforeAfterSlider();
+    }
+    function initBeforeAfterSlider() {
+      const box = document.getElementById('baSlider'), after = document.getElementById('baAfter'), handle = document.getElementById('baHandle');
+      if (!box) return; let drag = false;
+      const move = x => { const r = box.getBoundingClientRect(); let p = Math.max(0, Math.min(100, ((x - r.left) / r.width) * 100)); after.style.clipPath = `inset(0 ${100-p}% 0 0)`; handle.style.left = p + '%'; };
+      box.addEventListener('pointerdown', e => { drag = true; move(e.clientX); });
+      window.addEventListener('pointermove', e => { if (drag) move(e.clientX); });
+      window.addEventListener('pointerup', () => drag = false);
+    }
+
+    function renderSidebars() {
+      const html = list => list.map(p => `<div class="side-post-item" onclick="openTab('${p.id}')"><div class="side-thumb" style="background:${p.bg};">Ps</div><div><div class="side-info-title">${p.title}</div><div class="side-info-meta">${p.readTime}</div></div></div>`).join('');
+      document.getElementById('featuredList').innerHTML = html(DB.posts.slice(0, 2));
+      document.getElementById('relatedList').innerHTML = html([...DB.posts].reverse().slice(0, 2));
+      renderDailyTips();
+      renderQuiz();
+    }
+    function renderDailyTips() {
+      const item = DB.dailyTips[dailyTipIdx % DB.dailyTips.length];
+      document.getElementById('dailyTipsPanel').innerHTML = `
+        <div class="daily-tip-box">
+          <div>${item.tip}</div>
+          <div class="daily-tip-actions">
+            <button style="color:var(--ps-cyan);text-decoration:underline;" onclick="openTab('${item.post}')">Read guide</button>
+            <button style="color:#fff;" onclick="dailyTipIdx=(dailyTipIdx+1)%DB.dailyTips.length;renderDailyTips();">Next Tip &rarr;</button>
+          </div>
+        </div>`;
+    }
+    function renderQuiz() {
+      const q = DB.quiz;
+      document.getElementById('quizPanel').innerHTML = `
+        <div class="quiz-q">${q.q}</div>
+        ${q.options.map((opt, i) => {
+          let cls = 'quiz-opt';
+          if (quizAnswered !== null) {
+            if (i === q.correct) cls += ' correct';
+            else if (i === quizAnswered) cls += ' wrong';
+          }
+          return `<button class="${cls}" onclick="answerQuiz(${i})">${opt}</button>`;
+        }).join('')}
+        <div class="quiz-feedback">${quizAnswered !== null ? (quizAnswered === q.correct ? 'Correct! ' + q.explain : 'Try again — ' + q.explain) : ''}</div>`;
+    }
+    function answerQuiz(i) { quizAnswered = i; renderQuiz(); }
+
+    function toggleBookmark(id) { if (!isLoggedIn) { openModal('loginModal'); return; } bookmarks = bookmarks.includes(id) ? bookmarks.filter(x => x !== id) : [...bookmarks, id]; try{localStorage.setItem('pstut_bookmarks',JSON.stringify(bookmarks));}catch(_){} renderActiveContent(); }
+    function adjustFont(d) { fontSize = Math.max(13, Math.min(22, fontSize + d)); document.documentElement.style.setProperty('--post-font-size', fontSize + 'px'); try{localStorage.setItem('pstut_font',String(fontSize));}catch(_){} }
+    function votePost(id, k) { const s = postStats[id] || { likes: 38, dislikes: 1, rating: 5 }; s[k]++; postStats[id] = s; try{localStorage.setItem('pstut_stats',JSON.stringify(postStats));}catch(_){} renderActiveContent(); }
+    function ratePost(id, r) { const s = postStats[id] || { likes: 38, dislikes: 1, rating: 5 }; s.rating = r; postStats[id] = s; try{localStorage.setItem('pstut_stats',JSON.stringify(postStats));}catch(_){} renderActiveContent(); }
+    function addComment(id) { const name = document.getElementById('cName').value.trim() || 'Guest'; const text = document.getElementById('cText').value.trim(); if (!text) return; commentsStore[id] = [{ author: name, date: 'Just now', text }, ...(commentsStore[id] || [])]; try{localStorage.setItem('pstut_comments',JSON.stringify(commentsStore));}catch(_){} renderActiveContent(); }
+    function applyThemePref(mode) {
+      const app = document.getElementById('psApp');
+      const btn = document.getElementById('themeToggleBtn');
+      const isLight = mode === 'light';
+      app.classList.toggle('light-theme', isLight);
+      if (btn) {
+        const sp = btn.querySelector('span');
+        const useEl = btn.querySelector('use');
+        if (sp) sp.textContent = isLight ? 'Light' : 'Dark';
+        const svgEl = btn.querySelector('svg');
+        if (svgEl) { svgEl.style.color = '#ffffff'; svgEl.style.fill = '#ffffff'; }
+        if (useEl) {
+          useEl.setAttribute('href', isLight ? '#i-sun' : '#i-moon');
+          useEl.setAttribute('fill', '#ffffff');
+        }
+      }
+      try { localStorage.setItem('pstut_theme', isLight ? 'light' : 'dark'); } catch (_) {}
+    }
+    function toggleThemeMode() {
+      const next = document.getElementById('psApp').classList.contains('light-theme') ? 'dark' : 'light';
+      applyThemePref(next);
+      showToast(next === 'dark' ? 'Dark Mode enabled' : 'Light Mode enabled');
+    }
+    function toggleReadingMode() { const a = document.getElementById('psApp').classList.toggle('reading-mode'); document.getElementById('topReadingBtn').classList.toggle('active', a); }
+    function toggleMobDrawer(w) { const tb = document.getElementById('psToolbar'), sb = document.getElementById('psSidebar'), bd = document.getElementById('mobBackdrop'); tb.classList.remove('mob-open'); sb.classList.remove('mob-open'); if (w==='toolbar'){tb.classList.add('mob-open');bd.classList.add('open');} if (w==='sidebar'){sb.classList.add('mob-open');bd.classList.add('open');} closeAI(); }
+    function closeMobDrawers() { document.getElementById('psToolbar').classList.remove('mob-open'); document.getElementById('psSidebar').classList.remove('mob-open'); document.getElementById('mobBackdrop').classList.remove('open'); }
+    function openModal(id) { document.getElementById(id).classList.add('open'); closeAI(); }
+    function closeModal(id) { document.getElementById(id).classList.remove('open'); }
+    function mockLogin() { isLoggedIn = true; closeModal('loginModal'); renderActiveContent(); }
+    function submitSubscribe() { closeModal('subModal'); showToast('Subscribed!'); }
+    const cs = document.getElementById('canvasScroll'), btt = document.getElementById('bttProg');
+    cs.addEventListener('scroll', () => {
+      const m = cs.scrollHeight - cs.clientHeight;
+      btt.style.strokeDashoffset = 125.66 * (1 - (m > 0 ? cs.scrollTop / m : 0));
+      const sb = document.getElementById('postStickyBar');
+      if (sb) sb.classList.toggle('visible', cs.scrollTop > 120);
+    });
+    function scrollToTop() { cs.scrollTo({ top: 0, behavior: 'smooth' }); }
+    function toggleAI(e) { if (e) e.stopPropagation(); closeMenusFrom(0); document.getElementById('aiDrawer').classList.toggle('open'); }
+    function closeAI() { document.getElementById('aiDrawer').classList.remove('open'); }
+    function setAiLang(l) { aiLang = l; document.getElementById('langEn').classList.toggle('active', l==='en-IN'); document.getElementById('langTa').classList.toggle('active', l==='ta-IN'); }
+    function sendAiMsg() { const inp = document.getElementById('aiInput'), t = inp.value.trim(); if (!t) return; const m = document.getElementById('aiMessages');
+      const ql = t.toLowerCase();
+      let reply = aiLang === 'ta-IN'
+        ? 'Ctrl+J: Layer Copy, J: Patch/Healing, P: Pen Tool, B: Brush, Ctrl+M: Curves.'
+        : 'Ctrl+J duplicates layer, J for Patch/Healing, P for Pen Tool, B for Brush, Ctrl+M for Curves.';
+      for (const [id, tool] of Object.entries(DB.tools)) {
+        if (ql.includes(id) || ql.includes(tool.name.toLowerCase())) {
+          reply = `${tool.name} (${tool.key}): ${tool.ta}`;
+          break;
+        }
+      }
+      m.innerHTML += `<div class="ai-msg user">${t}</div><div class="ai-msg bot">${reply}</div>`;
+      inp.value = ''; m.scrollTop = m.scrollHeight; }
+    function startVoiceTyping() { const SR = window.SpeechRecognition || window.webkitSpeechRecognition; if (!SR) return showToast('Voice typing not supported'); const r = new SR(); r.lang = aiLang; r.onresult = e => { document.getElementById('aiInput').value = e.results[0][0].transcript; sendAiMsg(); }; r.start(); }
+
+    const menubarEl = document.getElementById('psMenubar');
+    const searchInput = document.getElementById('liveSearchInput'), searchResults = document.getElementById('liveSearchResults');
+    function setSearchExpanded(exp) {
+      if (innerWidth <= 980) { menubarEl.classList.remove('search-expanded'); return; }
+      menubarEl.classList.toggle('search-expanded', Boolean(exp));
+    }
+    searchInput.addEventListener('focus', () => setSearchExpanded(true));
+    searchInput.addEventListener('blur', () => {
+      setTimeout(() => { if (!searchInput.value.trim() && !searchResults.matches(':hover')) setSearchExpanded(false); }, 140);
+    });
+    searchInput.addEventListener('input', () => {
+      const q = searchInput.value.trim().toLowerCase();
+      setSearchExpanded(Boolean(q) || document.activeElement === searchInput);
+      if (!q) return searchResults.classList.remove('open');
+      const hits = Object.entries(DB.tools).filter(([,t]) => t.name.toLowerCase().includes(q) || t.key.toLowerCase()===q).map(([id,t]) => `<div class="search-res-item" onclick="selectTool('${id}');searchResults.classList.remove('open');setSearchExpanded(false);"><div><div class="search-res-title">${t.name}</div><div class="search-res-meta">${t.ta}</div></div><span class="search-badge">${t.key}</span></div>`);
+      searchResults.innerHTML = hits.length ? hits.join('') : `<div class="search-res-item">No match</div>`;
+      searchResults.classList.add('open');
+    });
+
+    const popEls = ['psMenuPopover','psSubMenuPopover','psSubSubMenuPopover','psSubSubSubMenuPopover'].map(id => document.getElementById(id));
+    const comingNextPop = document.getElementById('psComingNextPopover');
+    const cnMenuTag = document.getElementById('cnMenuTag');
+    let activeTrigger = null;
+    let comingNextHideTimer = null;
+
+    function hideComingNextPopover() {
+      clearTimeout(comingNextHideTimer);
+      comingNextPop.classList.remove('open', 'touch-open');
+    }
+    function showComingNextPopover(btn, menuName, isTouch = false) {
+      clearTimeout(comingNextHideTimer);
+      closeMenusFrom(0);
+      activeTrigger = btn;
+      btn.classList.add('menu-active');
+      cnMenuTag.textContent = `${menuName} Menu`;
+      comingNextPop.classList.add('open');
+      comingNextPop.classList.toggle('touch-open', isTouch);
+      const r = btn.getBoundingClientRect();
+      const pr = comingNextPop.getBoundingClientRect();
+      const left = Math.max(8, Math.min(r.left, innerWidth - pr.width - 8));
+      const top = Math.max(8, Math.min(r.bottom + 4, innerHeight - pr.height - 8));
+      comingNextPop.style.left = left + 'px';
+      comingNextPop.style.top = top + 'px';
+    }
+
+    function closeMenusFrom(lvl = 0) { for (let i = lvl; i < popEls.length; i++) { popEls[i].classList.remove('open'); popEls[i].innerHTML = ''; } if (lvl===0 && activeTrigger){ activeTrigger.classList.remove('menu-active'); activeTrigger=null; } }
+    function clampPop(pop, x, y) { pop.classList.add('open'); const r = pop.getBoundingClientRect(); pop.style.left = Math.max(6, Math.min(x, innerWidth - r.width - 6)) + 'px'; pop.style.top = Math.max(6, Math.min(y, innerHeight - r.height - 6)) + 'px'; }
+    function renderMenuLevel(topMenu, lvl, items, x, y) {
+      const pop = popEls[lvl]; if (!pop || !items) return; closeMenusFrom(lvl);
+      const frag = document.createDocumentFragment();
+      items.forEach(item => {
+        if (item.sep) { const s = document.createElement('li'); s.className = 'ps-dd-sep'; frag.appendChild(s); return; }
+        const li = document.createElement('li'); li.className = 'ps-dd-item';
+        const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'ps-dd-btn';
+        const left = document.createElement('span'); left.className = 'dd-left';
+        const chk = document.createElement('span'); chk.className = 'dd-check'; chk.textContent = item.chk ? '✓' : '';
+        const lbl = document.createElement('span'); lbl.textContent = item.t; left.append(chk, lbl); btn.appendChild(left);
+        if (item.sub) { const a = document.createElement('span'); a.textContent = '▸'; btn.appendChild(a); }
+        else if (item.s) { const sc = document.createElement('span'); sc.className = 'shortcut'; sc.textContent = item.s; btn.appendChild(sc); }
+        li.appendChild(btn);
+        li.addEventListener('mouseenter', () => { pop.querySelectorAll('.active-parent').forEach(n => n.classList.remove('active-parent')); closeMenusFrom(lvl+1); if (item.sub && lvl+1<popEls.length){ li.classList.add('active-parent'); const rr = btn.getBoundingClientRect(); renderMenuLevel(topMenu, lvl+1, item.sub, rr.right-2, rr.top-3); } });
+        li.addEventListener('click', e => { e.stopPropagation(); if (item.sub) return; openMenuTutorialTab(topMenu, item); closeMenusFrom(0); });
+        frag.appendChild(li);
+      });
+      pop.replaceChildren(frag); clampPop(pop, x, y);
+    }
+    document.getElementById('topMenuNav').innerHTML = Object.keys(MENUS).map(n => `<li class="ps-menu-item"><button type="button" class="ps-menu-trigger" data-menu="${n}">${n}</button></li>`).join('');
+    document.querySelectorAll('#topMenuNav .ps-menu-trigger').forEach(btn => {
+      const n = btn.dataset.menu;
+      const isCN = COMING_NEXT_MENUS.has(n);
+      const openFileMenu = () => {
+        hideComingNextPopover();
+        const same = activeTrigger===btn && popEls[0].classList.contains('open');
+        closeMenusFrom(0);
+        if (same) return;
+        activeTrigger=btn; btn.classList.add('menu-active');
+        const r=btn.getBoundingClientRect();
+        renderMenuLevel(n, 0, MENUS[n], r.left, r.bottom+1);
+      };
+      btn.addEventListener('click', e => {
+        e.stopPropagation();
+        closeAI();
+        if (isCN) {
+          const alreadyOpen = activeTrigger === btn && comingNextPop.classList.contains('open');
+          closeMenusFrom(0);
+          if (alreadyOpen) hideComingNextPopover();
+          else {
+            showComingNextPopover(btn, n, true);
+            showToast(`${n} — Coming Next`);
+          }
+        } else {
+          openFileMenu();
+        }
+      });
+      btn.addEventListener('mouseenter', () => {
+        if (!isCN && activeTrigger && activeTrigger!==btn && popEls[0].classList.contains('open')) {
+          openFileMenu();
+        }
+      });
+    });
+
+    function closeAllPopupsExcept(keep) {
+      if (keep !== 'mobSheet') closeMobSheet();
+      if (keep !== 'toolbar' && keep !== 'sidebar') closeMobDrawers();
+      if (keep !== 'flyout') flyout.classList.remove('open');
+      if (keep !== 'menus') { closeMenusFrom(0); hideComingNextPopover(); }
+      if (keep !== 'tabsOverflow') document.getElementById('tabsOverflowMenu').classList.remove('open');
+      if (keep !== 'ai') closeAI();
+      if (keep !== 'search') {
+        searchResults.classList.remove('open');
+        if (!searchInput.value.trim()) setSearchExpanded(false);
+        const ms = document.getElementById('mnavSearch');
+        if (ms) ms.classList.remove('open');
+      }
+      if (keep !== 'tooltip') hideToolTooltip();
+    }
+
+    document.addEventListener('click', e => {
+      const t = e.target;
+      if (t.closest('#mobBottomNav') || t.closest('#mobSubsheet')) {
+        closeAllPopupsExcept('mobSheet');
+        return;
+      }
+      if (t.closest('#psToolbar') || t.closest('.mob-toggle-btn[onclick*="toolbar"]')) {
+        closeAllPopupsExcept('toolbar');
+        return;
+      }
+      if (t.closest('#psSidebar') || t.closest('.mob-toggle-btn[onclick*="sidebar"]')) {
+        closeAllPopupsExcept('sidebar');
+        return;
+      }
+      if (t.closest('.subtool-flyout')) {
+        closeAllPopupsExcept('flyout');
+        return;
+      }
+      if (t.closest('#topMenuNav') || popEls.some(p => p.contains(t)) || t.closest('#psComingNextPopover')) {
+        closeAllPopupsExcept('menus');
+        return;
+      }
+      if (t.closest('.tabs-overflow-menu') || t.closest('.tabs-overflow-btn')) {
+        closeAllPopupsExcept('tabsOverflow');
+        return;
+      }
+      if (t.closest('#aiDrawer') || t.closest('#aiFabBtn')) {
+        closeAllPopupsExcept('ai');
+        return;
+      }
+      if (t.closest('.ps-search-wrap')) {
+        closeAllPopupsExcept('search');
+        return;
+      }
+      // Clicked anywhere else on the page -> close EVERYTHING immediately
+      closeAllPopupsExcept(null);
+    }, true);
+    window.addEventListener('resize', () => {
+      updateTabsOverflowButton();
+      if (innerWidth <= 980) menubarEl.classList.remove('search-expanded');
+    });
+
+    function scrollMenuNavRight() {
+      const nav = document.getElementById('topMenuNav');
+      if (!nav) return;
+      if (nav.scrollLeft + nav.clientWidth >= nav.scrollWidth - 4) nav.scrollTo({ left: 0, behavior: 'smooth' });
+      else nav.scrollBy({ left: 110, behavior: 'smooth' });
+    }
+
+    (function lockBloggerCanonical() {
+      const canon = document.querySelector('link[rel="canonical"]');
+      if (!canon) return;
+      const loc = window.location.href || '';
+      if (/\/(20\d\d\/\d\d\/|p\/)/.test(loc)) {
+        canon.href = loc.split('?')[0].split('#')[0];
+        canon.dataset.bloggerLocked = '1';
+      }
+    })();
+
+
+    document.addEventListener('keydown', e => {
+      const tag = (e.target && e.target.tagName) || '';
+      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || e.target.isContentEditable) return;
+      if (e.key === 'Escape') {
+        closeMenusFrom(0); hideComingNextPopover(); flyout.classList.remove('open');
+        document.getElementById('tabsOverflowMenu').classList.remove('open');
+        closeAI(); closeMobDrawers();
+        return;
+      }
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
+      const k = e.key.toLowerCase();
+      const keyMap = { v:'move', m:'marquee', l:'lasso', w:'wand', c:'crop', i:'eyedrop', j:'patch', b:'brush', s:'clone', y:'history', e:'eraser', g:'gradient', o:'dodge', p:'pen', t:'type', a:'path', u:'rect', h:'hand', z:'zoom' };
+      if (keyMap[k]) { e.preventDefault(); selectTool(keyMap[k]); showToast(DB.tools[keyMap[k]].name + ' (' + k.toUpperCase() + ')'); }
+      else if (k === 'q') { e.preventDefault(); toggleQuickMask(); }
+      else if (k === 'f') { e.preventDefault(); cycleScreenMode(); }
+      else if (k === 'd') { e.preventDefault(); resetColors(); }
+      else if (k === 'x') { e.preventDefault(); swapColors(); }
+    });
+
+    applyThemePref('dark'); try { localStorage.setItem('pstut_theme', 'dark'); } catch (_) {}
+
+    try {
+      const savedBm = JSON.parse(localStorage.getItem('pstut_bookmarks') || 'null');
+      if (Array.isArray(savedBm)) bookmarks = savedBm;
+      const savedStats = JSON.parse(localStorage.getItem('pstut_stats') || 'null');
+      if (savedStats && typeof savedStats === 'object') postStats = savedStats;
+      const savedComments = JSON.parse(localStorage.getItem('pstut_comments') || 'null');
+      if (savedComments && typeof savedComments === 'object') commentsStore = savedComments;
+      const savedFont = parseInt(localStorage.getItem('pstut_font') || '15', 10);
+      if (savedFont >= 13 && savedFont <= 22) { fontSize = savedFont; document.documentElement.style.setProperty('--post-font-size', fontSize + 'px'); }
+    } catch (_) {}
+
+
+    let mobSheetKey = null;
+    let mobSubToolsMode = false;
+    function closeMobSheet() {
+      mobSheetKey = null;
+      const sheet = document.getElementById('mobSubsheet');
+      if (sheet) sheet.classList.remove('open');
+      document.querySelectorAll('#mobBottomNav .mob-nav-btn').forEach(b => b.classList.remove('open'));
+    }
+    function syncMobNavActive() {
+      const homeBtn = document.getElementById('mnavHome');
+      if (homeBtn) homeBtn.classList.toggle('active', activeTabId === 'home' && !mobSheetKey);
+    }
+    function mobNavHome() {
+      closeMobSheet();
+      closeMobDrawers();
+      flyout.classList.remove('open');
+      resetHomeFilters();
+      openTab('home');
+      syncMobNavActive();
+    }
+    function mobOpenSiteSearch() {
+      closeMobSheet();
+      closeMobDrawers();
+      flyout.classList.remove('open');
+      closeAI();
+      const inp = document.getElementById('liveSearchInput');
+      const res = document.getElementById('liveSearchResults');
+      const btn = document.getElementById('mnavSearch');
+      if (btn) btn.classList.add('open');
+      if (inp) {
+        inp.focus();
+        inp.dispatchEvent(new Event('input'));
+        if (!inp.value.trim() && res) {
+          const quickHits = Object.entries(DB.tools).slice(0, 6).map(([id, t]) =>
+            `<div class="search-res-item" onclick="selectTool('${id}');document.getElementById('liveSearchResults').classList.remove('open');if(document.getElementById('mnavSearch'))document.getElementById('mnavSearch').classList.remove('open');"><div><div class="search-res-title">${t.name}</div><div class="search-res-meta">${t.ta}</div></div><span class="search-badge">${t.key}</span></div>`
+          ).join('');
+          res.innerHTML = quickHits;
+          res.classList.add('open');
+        }
+      }
+    }
+    function mobOpenToolbarIcons() {
+      closeMobSheet();
+      mobSubToolsMode = false;
+      const tb = document.getElementById('psToolbar');
+      const bd = document.getElementById('mobBackdrop');
+      document.getElementById('psSidebar').classList.remove('mob-open');
+      tb.classList.add('mob-open');
+      bd.classList.add('open');
+      showToast('Toolbar Icons — tap any tool');
+    }
+    function mobOpenSubToolsFlyout() {
+      closeMobSheet();
+      mobSubToolsMode = true;
+      const tb = document.getElementById('psToolbar');
+      const bd = document.getElementById('mobBackdrop');
+      document.getElementById('psSidebar').classList.remove('mob-open');
+      tb.classList.add('mob-open');
+      bd.classList.add('open');
+      const firstAvail = Object.keys(DB.tools).find(id => id !== 'artboard' && !isToolComingNext(id) && (DB.tools[id].subs || []).length > 1) || 'move';
+      setTimeout(() => {
+        const btn = document.querySelector(`#toolbarGrid [data-tool-id="${firstAvail}"]`);
+        openSubFlyout({ preventDefault(){}, stopPropagation(){}, currentTarget: btn }, firstAvail);
+      }, 140);
+      showToast('Sub Tools — right-click menu opened');
+    }
+    function mobOpenSidebarSection(section) {
+      closeMobSheet();
+      const sb = document.getElementById('psSidebar');
+      const bd = document.getElementById('mobBackdrop');
+      document.getElementById('psToolbar').classList.remove('mob-open');
+      sb.classList.add('mob-open');
+      bd.classList.add('open');
+      const targetId = section === 'featured' ? 'featuredList' : 'relatedList';
+      const el = document.getElementById(targetId);
+      if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+    function mobApplyLevel(lvl) {
+      closeMobSheet();
+      if (activeTabId !== 'home') openTab('home');
+      setHomeFilter('level', lvl);
+    }
+    function mobApplyDownload(res) {
+      closeMobSheet();
+      if (activeTabId !== 'home') openTab('home');
+      setHomeFilter('resource', res);
+    }
+    function mobToggleSheet(key) {
+      const sheet = document.getElementById('mobSubsheet');
+      if (!sheet) return;
+      if (mobSheetKey === key && sheet.classList.contains('open')) {
+        closeMobSheet();
+        return;
+      }
+      closeMobDrawers();
+      flyout.classList.remove('open');
+      mobSheetKey = key;
+      document.querySelectorAll('#mobBottomNav .mob-nav-btn').forEach(b => b.classList.remove('open'));
+      const btnMap = { tools: 'mnavTools', tutorials: 'mnavTutorials', level: 'mnavLevel', downloads: 'mnavDownloads' };
+      if (btnMap[key]) document.getElementById(btnMap[key]).classList.add('open');
+
+      const configs = {
+        tools: {
+          title: 'Tools',
+          cols: '',
+          items: [
+            { label: 'Icons (Main Tools)', action: 'mobOpenToolbarIcons()', active: false },
+            { label: 'Sub Tools (Right-Click)', action: 'mobOpenSubToolsFlyout()', active: false }
+          ]
+        },
+        tutorials: {
+          title: 'Tutorials',
+          cols: '',
+          items: [
+            { label: 'Featured Post', action: "mobOpenSidebarSection('featured')", active: false },
+            { label: 'Related Post', action: "mobOpenSidebarSection('related')", active: false }
+          ]
+        },
+        level: {
+          title: 'Exp. Level',
+          cols: 'cols-3',
+          items: [
+            { label: 'Beginner', action: "mobApplyLevel('Beginner')", active: filterLevel === 'Beginner' },
+            { label: 'Intermediate', action: "mobApplyLevel('Intermediate')", active: filterLevel === 'Intermediate' },
+            { label: 'Expert', action: "mobApplyLevel('Expert')", active: filterLevel === 'Expert' }
+          ]
+        },
+        downloads: {
+          title: 'Downloads',
+          cols: '',
+          items: [
+            { label: 'PSD File', action: "mobApplyDownload('PSD Files')", active: filterResource === 'PSD Files' },
+            { label: 'Brushes', action: "mobApplyDownload('Brushes')", active: filterResource === 'Brushes' },
+            { label: 'Font', action: "mobApplyDownload('Fonts')", active: filterResource === 'Fonts' },
+            { label: 'Plug-In', action: "mobApplyDownload('Plug-ins')", active: filterResource === 'Plug-ins' }
+          ]
+        }
+      };
+      const cfg = configs[key];
+      sheet.innerHTML = `
+        <div class="mob-subsheet-head"><span>${cfg.title}</span><button type="button" onclick="closeMobSheet()" style="color:inherit;font-size:15px;line-height:1;">&times;</button></div>
+        <div class="mob-subsheet-grid ${cfg.cols}">
+          ${cfg.items.map(it => `<button type="button" class="mob-sheet-btn ${it.active?'active':''}" onclick="${it.action}">${it.label}</button>`).join('')}
+        </div>`;
+      sheet.classList.add('open');
+    }
+
+    // Intercept toolbar clicks when Sub Tools mode was chosen on mobile
+    document.getElementById('toolbarGrid').addEventListener('click', function(e) {
+      if (!mobSubToolsMode || innerWidth > 980) return;
+      const btn = e.target.closest('.ps-tool-btn');
+      if (!btn || btn.classList.contains('coming-next-tool')) return;
+      const toolId = btn.dataset.toolId;
+      if (!toolId) return;
+      e.preventDefault();
+      e.stopPropagation();
+      openSubFlyout({ preventDefault(){}, stopPropagation(){}, currentTarget: btn }, toolId);
+    }, true);
+
+    const _origRenderTabs = renderTabs;
+    renderTabs = function() { _origRenderTabs(); syncMobNavActive(); };
+    const _origCloseMobDrawers = closeMobDrawers;
+    closeMobDrawers = function() { _origCloseMobDrawers(); mobSubToolsMode = false; };
+
+
+    document.addEventListener('touchstart', e => {
+      const t = e.target;
+      if (t.closest('#mobBottomNav') || t.closest('#mobSubsheet') || t.closest('#psToolbar') || t.closest('#psSidebar') || t.closest('.subtool-flyout') || t.closest('#topMenuNav') || t.closest('#aiDrawer') || t.closest('#aiFabBtn') || t.closest('.ps-search-wrap') || t.closest('.tabs-overflow-menu') || t.closest('.tabs-overflow-btn')) return;
+      closeAllPopupsExcept(null);
+    }, { passive: true });
+
+    renderToolbar(); renderOptionsBar(currentToolId); renderTabs(); renderSidebars(); renderActiveContent();
+    setTimeout(() => document.getElementById('psSplash').classList.add('done'), 900);
+  </script>
+</body>
+</html>
