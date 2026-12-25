@@ -5,28 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>PSTUTSTAMIL.COM — Adobe Photoshop CC 2019 Tutorials in Tamil &amp; English</title>
   <meta name="description" content="Learn Adobe Photoshop CC 2019 in Tamil and English with interactive workspace tutorials, shortcuts, color grading, skin retouching, layer masking, PSD files, brushes, and fonts." />
-  <meta name="robots" content="index, follow, max-image-preview:large" />
-  <link rel="canonical" href="https://www.pstutstamil.com/" />
+  <meta name="robots" content="noindex, follow" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="PSTUTSTAMIL.COM" />
   <meta property="og:title" content="PSTUTSTAMIL.COM — Photoshop CC 2019 Tutorials in Tamil" />
   <meta property="og:description" content="Interactive Photoshop CC 2019 tutorials, shortcuts, PSD files, brushes, and Tamil guides." />
   <meta property="og:url" content="https://www.pstutstamil.com/" />
   <meta name="twitter:card" content="summary_large_image" />
-  <script type="application/ld+json" id="ldJsonSchema">
-  {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    "name": "PSTUTSTAMIL.COM",
-    "url": "https://www.pstutstamil.com/",
-    "description": "Adobe Photoshop CC 2019 tutorials in Tamil and English.",
-    "potentialAction": {
-      "@type": "SearchAction",
-      "target": "https://www.pstutstamil.com/search?q={search_term_string}",
-      "query-input": "required name=search_term_string"
-    }
-  }
-  </script>
   <style>
     :root {
       --bg-panel: #383838;
@@ -1698,40 +1683,21 @@
       el.outerHTML = `<div class="yt-embed-wrap"><iframe src="https://www.youtube.com/embed/${ytId}?autoplay=1" title="${title}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>`;
     }
     function updateSeoMeta(tab) {
-      const ld = document.getElementById('ldJsonSchema');
-      const desc = document.querySelector('meta[name="description"]');
-      const canon = document.querySelector('link[rel="canonical"]');
-      const ogTitle = document.querySelector('meta[property="og:title"]');
       if (!tab || tab.type === 'home') {
-        document.title = 'PSTUTSTAMIL.COM — Adobe Photoshop CC 2019 Tutorials in Tamil & English';
-        if (desc) desc.content = 'Learn Adobe Photoshop CC 2019 in Tamil and English with interactive workspace tutorials, shortcuts, color grading, skin retouching, layer masking, PSD files, brushes, and fonts.';
-        if (canon) canon.href = 'https://www.pstutstamil.com/';
-        if (ogTitle) ogTitle.content = document.title;
-        if (ld) ld.textContent = JSON.stringify({"@context":"https://schema.org","@type":"WebSite","name":"PSTUTSTAMIL.COM","url":"https://www.pstutstamil.com/"});
-        return;
-      }
-      if (tab.type === 'post') {
+        document.title = 'Photoshop CC 2019 Workspace — PSTUTSTAMIL.COM';
+      } else if (tab.type === 'post') {
         const p = DB.posts.find(x => x.id === tab.ref);
-        if (!p) return;
-        const postUrl = POST_URLS[p.id] || 'https://www.pstutstamil.com/';
-        document.title = `${p.title} | PSTUTSTAMIL.COM`;
-        if (desc) desc.content = `${p.title} — ${p.cat} tutorial (${p.level}, ${p.readTime}) in Tamil & English.`;
-        if (canon && !canon.dataset.bloggerLocked) canon.href = postUrl;
-        if (ogTitle) ogTitle.content = document.title;
-        if (ld) ld.textContent = JSON.stringify({"@context":"https://schema.org","@type":"TechArticle","headline":p.title,"mainEntityOfPage":postUrl,"articleSection":p.cat,"datePublished":"2026-12-22","author":{"@type":"Organization","name":"PSTUTSTAMIL.COM"}});
+        if (p) document.title = `${p.title} — Workspace`;
       } else if (tab.type === 'tool') {
         const t = DB.tools[tab.ref];
-        if (!t) return;
-        document.title = `${t.name} (${t.key}) — Photoshop CC 2019 Tutorial | PSTUTSTAMIL.COM`;
-        if (desc) desc.content = t.ta;
-        if (ogTitle) ogTitle.content = document.title;
+        if (t) document.title = `${t.name} (${t.key}) — Workspace`;
       }
     }
 
     function renderActiveContent() {
       const area = document.getElementById('tabContentArea');
       const tab = openTabs.find(t => t.id === activeTabId);
-      updateSeoMeta(tab);
+      // Disabled in standalone workspace copy so Blogger SEO remains canonical
       if (!tab || tab.type === 'home') {
         const filtered = DB.posts.filter(p => (filterResource === 'All' || p.resource === filterResource) && (filterLevel === 'All' || p.level === filterLevel));
         const resOpts = ['All', ...RESOURCE_OPTIONS].map(o => `<option value="${o}" ${filterResource===o?'selected':''}>${o === 'All' ? 'All Resources' : o}</option>`).join('');
@@ -2033,17 +1999,6 @@
       if (nav.scrollLeft + nav.clientWidth >= nav.scrollWidth - 4) nav.scrollTo({ left: 0, behavior: 'smooth' });
       else nav.scrollBy({ left: 110, behavior: 'smooth' });
     }
-
-    (function lockBloggerCanonical() {
-      const canon = document.querySelector('link[rel="canonical"]');
-      if (!canon) return;
-      const loc = window.location.href || '';
-      if (/\/(20\d\d\/\d\d\/|p\/)/.test(loc)) {
-        canon.href = loc.split('?')[0].split('#')[0];
-        canon.dataset.bloggerLocked = '1';
-      }
-    })();
-
 
     document.addEventListener('keydown', e => {
       const tag = (e.target && e.target.tagName) || '';
